@@ -1,0 +1,12 @@
+[submodule "icons/gruvbox-plus"]
+	path = icons/gruvbox-plus
+	url = https://github.com/SylEleuth/gruvbox-plus-icon-pack.git
+[submodule "themes/sunrise"]
+	path = themes/sunrise
+	url = https://github.com/i-mint/sunrise.git
+[submodule "zsh/.config/zsh/plugins/zsh-autosuggestions"]
+	path = zsh/.config/zsh/plugins/zsh-autosuggestions
+	url = https://github.com/zsh-users/zsh-autosuggestions.git
+[submodule "zsh/.config/zsh/plugins/zsh-syntax-highlighting"]
+	path = zsh/.config/zsh/plugins/zsh-syntax-highlighting
+	url = https://github.com/zsh-users/zsh-syntax-highlighting.git
