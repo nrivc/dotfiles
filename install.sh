@@ -7,7 +7,7 @@
 set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-PACKAGES=(niri nano foot fontconfig wallpapers zsh)
+PACKAGES=(niri nano foot fontconfig wallpapers zsh xcompose)
 
 echo "==> Dotfiles installer"
 echo "Repo directory: $REPO_DIR"
