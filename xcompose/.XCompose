@@ -2398,7 +2398,7 @@ include "%L"
 <Multi_key> <dollar> <a> <underscore> <0>			: "ḁ"	U1e01	# X-SAMPA [a_0]  voiceless
 <Multi_key> <dollar> <a> <underscore> <greater>			: "aʼ"	# X-SAMPA [a_>]  ejective
 <Multi_key> <dollar> <a> <underscore> <question> <backslash>	: "aˤ"	# X-SAMPA [a_?\]  pharyngealized
-<Multi_key> <dollar> <a> <underscore> <dead_circumflex>		: "ȃ"	U0203	# X-SAMPA [a_^]  non-syllabic
+<Multi_key> <dollar> <a> <underscore> <dead_circumflex>		: "a̯"	# X-SAMPA [a_^]  non-syllabic
 <Multi_key> <dollar> <a> <underscore> <braceright>		: "a͊"	# X-SAMPA [a_}]  no audible release
 <Multi_key> <dollar> <a> <underscore> <A>			: "a̘"	# X-SAMPA [a_A]  advanced tongue root
 <Multi_key> <dollar> <a> <underscore> <a>			: "a̺"	# X-SAMPA [a_a]  apical
@@ -2449,7 +2449,7 @@ include "%L"
 <Multi_key> <dollar> <b> <underscore> <0>			: "b̥"	# X-SAMPA [b_0]  voiceless
 <Multi_key> <dollar> <b> <underscore> <greater>			: "bʼ"	# X-SAMPA [b_>]  ejective
 <Multi_key> <dollar> <b> <underscore> <question> <backslash>	: "bˤ"	# X-SAMPA [b_?\]  pharyngealized
-<Multi_key> <dollar> <b> <underscore> <dead_circumflex>		: "b̑"	# X-SAMPA [b_^]  non-syllabic
+<Multi_key> <dollar> <b> <underscore> <dead_circumflex>		: "b̯"	# X-SAMPA [b_^]  non-syllabic
 <Multi_key> <dollar> <b> <underscore> <braceright>		: "b͊"	# X-SAMPA [b_}]  no audible release
 <Multi_key> <dollar> <b> <underscore> <A>			: "b̘"	# X-SAMPA [b_A]  advanced tongue root
 <Multi_key> <dollar> <b> <underscore> <a>			: "b̺"	# X-SAMPA [b_a]  apical
@@ -2500,7 +2500,7 @@ include "%L"
 <Multi_key> <dollar> <b> <underscore> <less> <underscore> <0>	: "ɓ̥"	# X-SAMPA [b_<_0]  voiceless
 <Multi_key> <dollar> <b> <underscore> <less> <underscore> <greater>	: "ɓʼ"	# X-SAMPA [b_<_>]  ejective
 <Multi_key> <dollar> <b> <underscore> <less> <underscore> <question> <backslash>	: "ɓˤ"	# X-SAMPA [b_<_?\]  pharyngealized
-<Multi_key> <dollar> <b> <underscore> <less> <underscore> <dead_circumflex>	: "ɓ̑"	# X-SAMPA [b_<_^]  non-syllabic
+<Multi_key> <dollar> <b> <underscore> <less> <underscore> <dead_circumflex>	: "ɓ̯"	# X-SAMPA [b_<_^]  non-syllabic
 <Multi_key> <dollar> <b> <underscore> <less> <underscore> <braceright>	: "ɓ͊"	# X-SAMPA [b_<_}]  no audible release
 <Multi_key> <dollar> <b> <underscore> <less> <underscore> <A>	: "ɓ̘"	# X-SAMPA [b_<_A]  advanced tongue root
 <Multi_key> <dollar> <b> <underscore> <less> <underscore> <a>	: "ɓ̺"	# X-SAMPA [b_<_a]  apical
@@ -2551,7 +2551,7 @@ include "%L"
 <Multi_key> <dollar> <c> <underscore> <0>			: "c̥"	# X-SAMPA [c_0]  voiceless
 <Multi_key> <dollar> <c> <underscore> <greater>			: "cʼ"	# X-SAMPA [c_>]  ejective
 <Multi_key> <dollar> <c> <underscore> <question> <backslash>	: "cˤ"	# X-SAMPA [c_?\]  pharyngealized
-<Multi_key> <dollar> <c> <underscore> <dead_circumflex>		: "c̑"	# X-SAMPA [c_^]  non-syllabic
+<Multi_key> <dollar> <c> <underscore> <dead_circumflex>		: "c̯"	# X-SAMPA [c_^]  non-syllabic
 <Multi_key> <dollar> <c> <underscore> <braceright>		: "c͊"	# X-SAMPA [c_}]  no audible release
 <Multi_key> <dollar> <c> <underscore> <A>			: "c̘"	# X-SAMPA [c_A]  advanced tongue root
 <Multi_key> <dollar> <c> <underscore> <a>			: "c̺"	# X-SAMPA [c_a]  apical
@@ -2602,7 +2602,7 @@ include "%L"
 <Multi_key> <dollar> <d> <underscore> <0>			: "d̥"	# X-SAMPA [d_0]  voiceless
 <Multi_key> <dollar> <d> <underscore> <greater>			: "dʼ"	# X-SAMPA [d_>]  ejective
 <Multi_key> <dollar> <d> <underscore> <question> <backslash>	: "dˤ"	# X-SAMPA [d_?\]  pharyngealized
-<Multi_key> <dollar> <d> <underscore> <dead_circumflex>		: "d̑"	# X-SAMPA [d_^]  non-syllabic
+<Multi_key> <dollar> <d> <underscore> <dead_circumflex>		: "d̯"	# X-SAMPA [d_^]  non-syllabic
 <Multi_key> <dollar> <d> <underscore> <braceright>		: "d͊"	# X-SAMPA [d_}]  no audible release
 <Multi_key> <dollar> <d> <underscore> <A>			: "d̘"	# X-SAMPA [d_A]  advanced tongue root
 <Multi_key> <dollar> <d> <underscore> <a>			: "d̺"	# X-SAMPA [d_a]  apical
@@ -2652,7 +2652,7 @@ include "%L"
 <Multi_key> <dollar> <d> <dead_grave> <underscore> <0>		: "ɖ̥"	# X-SAMPA [d`_0]  voiceless
 <Multi_key> <dollar> <d> <dead_grave> <underscore> <greater>	: "ɖʼ"	# X-SAMPA [d`_>]  ejective
 <Multi_key> <dollar> <d> <dead_grave> <underscore> <question> <backslash>	: "ɖˤ"	# X-SAMPA [d`_?\]  pharyngealized
-<Multi_key> <dollar> <d> <dead_grave> <underscore> <dead_circumflex>	: "ɖ̑"	# X-SAMPA [d`_^]  non-syllabic
+<Multi_key> <dollar> <d> <dead_grave> <underscore> <dead_circumflex>	: "ɖ̯"	# X-SAMPA [d`_^]  non-syllabic
 <Multi_key> <dollar> <d> <dead_grave> <underscore> <braceright>	: "ɖ͊"	# X-SAMPA [d`_}]  no audible release
 <Multi_key> <dollar> <d> <dead_grave> <underscore> <A>		: "ɖ̘"	# X-SAMPA [d`_A]  advanced tongue root
 <Multi_key> <dollar> <d> <dead_grave> <underscore> <a>		: "ɖ̺"	# X-SAMPA [d`_a]  apical
@@ -2703,7 +2703,7 @@ include "%L"
 <Multi_key> <dollar> <d> <underscore> <less> <underscore> <0>	: "ɗ̥"	# X-SAMPA [d_<_0]  voiceless
 <Multi_key> <dollar> <d> <underscore> <less> <underscore> <greater>	: "ɗʼ"	# X-SAMPA [d_<_>]  ejective
 <Multi_key> <dollar> <d> <underscore> <less> <underscore> <question> <backslash>	: "ɗˤ"	# X-SAMPA [d_<_?\]  pharyngealized
-<Multi_key> <dollar> <d> <underscore> <less> <underscore> <dead_circumflex>	: "ɗ̑"	# X-SAMPA [d_<_^]  non-syllabic
+<Multi_key> <dollar> <d> <underscore> <less> <underscore> <dead_circumflex>	: "ɗ̯"	# X-SAMPA [d_<_^]  non-syllabic
 <Multi_key> <dollar> <d> <underscore> <less> <underscore> <braceright>	: "ɗ͊"	# X-SAMPA [d_<_}]  no audible release
 <Multi_key> <dollar> <d> <underscore> <less> <underscore> <A>	: "ɗ̘"	# X-SAMPA [d_<_A]  advanced tongue root
 <Multi_key> <dollar> <d> <underscore> <less> <underscore> <a>	: "ɗ̺"	# X-SAMPA [d_<_a]  apical
@@ -2754,7 +2754,7 @@ include "%L"
 <Multi_key> <dollar> <e> <underscore> <0>			: "e̥"	# X-SAMPA [e_0]  voiceless
 <Multi_key> <dollar> <e> <underscore> <greater>			: "eʼ"	# X-SAMPA [e_>]  ejective
 <Multi_key> <dollar> <e> <underscore> <question> <backslash>	: "eˤ"	# X-SAMPA [e_?\]  pharyngealized
-<Multi_key> <dollar> <e> <underscore> <dead_circumflex>		: "ȇ"	U0207	# X-SAMPA [e_^]  non-syllabic
+<Multi_key> <dollar> <e> <underscore> <dead_circumflex>		: "e̯"	# X-SAMPA [e_^]  non-syllabic
 <Multi_key> <dollar> <e> <underscore> <braceright>		: "e͊"	# X-SAMPA [e_}]  no audible release
 <Multi_key> <dollar> <e> <underscore> <A>			: "e̘"	# X-SAMPA [e_A]  advanced tongue root
 <Multi_key> <dollar> <e> <underscore> <a>			: "e̺"	# X-SAMPA [e_a]  apical
@@ -2805,7 +2805,7 @@ include "%L"
 <Multi_key> <dollar> <f> <underscore> <0>			: "f̥"	# X-SAMPA [f_0]  voiceless
 <Multi_key> <dollar> <f> <underscore> <greater>			: "fʼ"	# X-SAMPA [f_>]  ejective
 <Multi_key> <dollar> <f> <underscore> <question> <backslash>	: "fˤ"	# X-SAMPA [f_?\]  pharyngealized
-<Multi_key> <dollar> <f> <underscore> <dead_circumflex>		: "f̑"	# X-SAMPA [f_^]  non-syllabic
+<Multi_key> <dollar> <f> <underscore> <dead_circumflex>		: "f̯"	# X-SAMPA [f_^]  non-syllabic
 <Multi_key> <dollar> <f> <underscore> <braceright>		: "f͊"	# X-SAMPA [f_}]  no audible release
 <Multi_key> <dollar> <f> <underscore> <A>			: "f̘"	# X-SAMPA [f_A]  advanced tongue root
 <Multi_key> <dollar> <f> <underscore> <a>			: "f̺"	# X-SAMPA [f_a]  apical
@@ -2856,7 +2856,7 @@ include "%L"
 <Multi_key> <dollar> <g> <underscore> <0>			: "ɡ̥"	# X-SAMPA [g_0]  voiceless
 <Multi_key> <dollar> <g> <underscore> <greater>			: "ɡʼ"	# X-SAMPA [g_>]  ejective
 <Multi_key> <dollar> <g> <underscore> <question> <backslash>	: "ɡˤ"	# X-SAMPA [g_?\]  pharyngealized
-<Multi_key> <dollar> <g> <underscore> <dead_circumflex>		: "ɡ̑"	# X-SAMPA [g_^]  non-syllabic
+<Multi_key> <dollar> <g> <underscore> <dead_circumflex>		: "ɡ̯"	# X-SAMPA [g_^]  non-syllabic
 <Multi_key> <dollar> <g> <underscore> <braceright>		: "ɡ͊"	# X-SAMPA [g_}]  no audible release
 <Multi_key> <dollar> <g> <underscore> <A>			: "ɡ̘"	# X-SAMPA [g_A]  advanced tongue root
 <Multi_key> <dollar> <g> <underscore> <a>			: "ɡ̺"	# X-SAMPA [g_a]  apical
@@ -2907,7 +2907,7 @@ include "%L"
 <Multi_key> <dollar> <g> <underscore> <less> <underscore> <0>	: "ɠ̥"	# X-SAMPA [g_<_0]  voiceless
 <Multi_key> <dollar> <g> <underscore> <less> <underscore> <greater>	: "ɠʼ"	# X-SAMPA [g_<_>]  ejective
 <Multi_key> <dollar> <g> <underscore> <less> <underscore> <question> <backslash>	: "ɠˤ"	# X-SAMPA [g_<_?\]  pharyngealized
-<Multi_key> <dollar> <g> <underscore> <less> <underscore> <dead_circumflex>	: "ɠ̑"	# X-SAMPA [g_<_^]  non-syllabic
+<Multi_key> <dollar> <g> <underscore> <less> <underscore> <dead_circumflex>	: "ɠ̯"	# X-SAMPA [g_<_^]  non-syllabic
 <Multi_key> <dollar> <g> <underscore> <less> <underscore> <braceright>	: "ɠ͊"	# X-SAMPA [g_<_}]  no audible release
 <Multi_key> <dollar> <g> <underscore> <less> <underscore> <A>	: "ɠ̘"	# X-SAMPA [g_<_A]  advanced tongue root
 <Multi_key> <dollar> <g> <underscore> <less> <underscore> <a>	: "ɠ̺"	# X-SAMPA [g_<_a]  apical
@@ -2958,7 +2958,7 @@ include "%L"
 <Multi_key> <dollar> <h> <underscore> <0>			: "h̥"	# X-SAMPA [h_0]  voiceless
 <Multi_key> <dollar> <h> <underscore> <greater>			: "hʼ"	# X-SAMPA [h_>]  ejective
 <Multi_key> <dollar> <h> <underscore> <question> <backslash>	: "hˤ"	# X-SAMPA [h_?\]  pharyngealized
-<Multi_key> <dollar> <h> <underscore> <dead_circumflex>		: "h̑"	# X-SAMPA [h_^]  non-syllabic
+<Multi_key> <dollar> <h> <underscore> <dead_circumflex>		: "h̯"	# X-SAMPA [h_^]  non-syllabic
 <Multi_key> <dollar> <h> <underscore> <braceright>		: "h͊"	# X-SAMPA [h_}]  no audible release
 <Multi_key> <dollar> <h> <underscore> <A>			: "h̘"	# X-SAMPA [h_A]  advanced tongue root
 <Multi_key> <dollar> <h> <underscore> <a>			: "h̺"	# X-SAMPA [h_a]  apical
@@ -3009,7 +3009,7 @@ include "%L"
 <Multi_key> <dollar> <h> <backslash> <underscore> <0>		: "ɦ̥"	# X-SAMPA [h\_0]  voiceless
 <Multi_key> <dollar> <h> <backslash> <underscore> <greater>	: "ɦʼ"	# X-SAMPA [h\_>]  ejective
 <Multi_key> <dollar> <h> <backslash> <underscore> <question> <backslash>	: "ɦˤ"	# X-SAMPA [h\_?\]  pharyngealized
-<Multi_key> <dollar> <h> <backslash> <underscore> <dead_circumflex>	: "ɦ̑"	# X-SAMPA [h\_^]  non-syllabic
+<Multi_key> <dollar> <h> <backslash> <underscore> <dead_circumflex>	: "ɦ̯"	# X-SAMPA [h\_^]  non-syllabic
 <Multi_key> <dollar> <h> <backslash> <underscore> <braceright>	: "ɦ͊"	# X-SAMPA [h\_}]  no audible release
 <Multi_key> <dollar> <h> <backslash> <underscore> <A>		: "ɦ̘"	# X-SAMPA [h\_A]  advanced tongue root
 <Multi_key> <dollar> <h> <backslash> <underscore> <a>		: "ɦ̺"	# X-SAMPA [h\_a]  apical
@@ -3060,7 +3060,7 @@ include "%L"
 <Multi_key> <dollar> <i> <underscore> <0>			: "i̥"	# X-SAMPA [i_0]  voiceless
 <Multi_key> <dollar> <i> <underscore> <greater>			: "iʼ"	# X-SAMPA [i_>]  ejective
 <Multi_key> <dollar> <i> <underscore> <question> <backslash>	: "iˤ"	# X-SAMPA [i_?\]  pharyngealized
-<Multi_key> <dollar> <i> <underscore> <dead_circumflex>		: "ȋ"	U020b	# X-SAMPA [i_^]  non-syllabic
+<Multi_key> <dollar> <i> <underscore> <dead_circumflex>		: "i̯"	# X-SAMPA [i_^]  non-syllabic
 <Multi_key> <dollar> <i> <underscore> <braceright>		: "i͊"	# X-SAMPA [i_}]  no audible release
 <Multi_key> <dollar> <i> <underscore> <A>			: "i̘"	# X-SAMPA [i_A]  advanced tongue root
 <Multi_key> <dollar> <i> <underscore> <a>			: "i̺"	# X-SAMPA [i_a]  apical
@@ -3111,7 +3111,7 @@ include "%L"
 <Multi_key> <dollar> <j> <underscore> <0>			: "j̥"	# X-SAMPA [j_0]  voiceless
 <Multi_key> <dollar> <j> <underscore> <greater>			: "jʼ"	# X-SAMPA [j_>]  ejective
 <Multi_key> <dollar> <j> <underscore> <question> <backslash>	: "jˤ"	# X-SAMPA [j_?\]  pharyngealized
-<Multi_key> <dollar> <j> <underscore> <dead_circumflex>		: "j̑"	# X-SAMPA [j_^]  non-syllabic
+<Multi_key> <dollar> <j> <underscore> <dead_circumflex>		: "j̯"	# X-SAMPA [j_^]  non-syllabic
 <Multi_key> <dollar> <j> <underscore> <braceright>		: "j͊"	# X-SAMPA [j_}]  no audible release
 <Multi_key> <dollar> <j> <underscore> <A>			: "j̘"	# X-SAMPA [j_A]  advanced tongue root
 <Multi_key> <dollar> <j> <underscore> <a>			: "j̺"	# X-SAMPA [j_a]  apical
@@ -3162,7 +3162,7 @@ include "%L"
 <Multi_key> <dollar> <j> <backslash> <underscore> <0>		: "ʝ̥"	# X-SAMPA [j\_0]  voiceless
 <Multi_key> <dollar> <j> <backslash> <underscore> <greater>	: "ʝʼ"	# X-SAMPA [j\_>]  ejective
 <Multi_key> <dollar> <j> <backslash> <underscore> <question> <backslash>	: "ʝˤ"	# X-SAMPA [j\_?\]  pharyngealized
-<Multi_key> <dollar> <j> <backslash> <underscore> <dead_circumflex>	: "ʝ̑"	# X-SAMPA [j\_^]  non-syllabic
+<Multi_key> <dollar> <j> <backslash> <underscore> <dead_circumflex>	: "ʝ̯"	# X-SAMPA [j\_^]  non-syllabic
 <Multi_key> <dollar> <j> <backslash> <underscore> <braceright>	: "ʝ͊"	# X-SAMPA [j\_}]  no audible release
 <Multi_key> <dollar> <j> <backslash> <underscore> <A>		: "ʝ̘"	# X-SAMPA [j\_A]  advanced tongue root
 <Multi_key> <dollar> <j> <backslash> <underscore> <a>		: "ʝ̺"	# X-SAMPA [j\_a]  apical
@@ -3213,7 +3213,7 @@ include "%L"
 <Multi_key> <dollar> <k> <underscore> <0>			: "k̥"	# X-SAMPA [k_0]  voiceless
 <Multi_key> <dollar> <k> <underscore> <greater>			: "kʼ"	# X-SAMPA [k_>]  ejective
 <Multi_key> <dollar> <k> <underscore> <question> <backslash>	: "kˤ"	# X-SAMPA [k_?\]  pharyngealized
-<Multi_key> <dollar> <k> <underscore> <dead_circumflex>		: "k̑"	# X-SAMPA [k_^]  non-syllabic
+<Multi_key> <dollar> <k> <underscore> <dead_circumflex>		: "k̯"	# X-SAMPA [k_^]  non-syllabic
 <Multi_key> <dollar> <k> <underscore> <braceright>		: "k͊"	# X-SAMPA [k_}]  no audible release
 <Multi_key> <dollar> <k> <underscore> <A>			: "k̘"	# X-SAMPA [k_A]  advanced tongue root
 <Multi_key> <dollar> <k> <underscore> <a>			: "k̺"	# X-SAMPA [k_a]  apical
@@ -3264,7 +3264,7 @@ include "%L"
 <Multi_key> <dollar> <l> <underscore> <0>			: "l̥"	# X-SAMPA [l_0]  voiceless
 <Multi_key> <dollar> <l> <underscore> <greater>			: "lʼ"	# X-SAMPA [l_>]  ejective
 <Multi_key> <dollar> <l> <underscore> <question> <backslash>	: "lˤ"	# X-SAMPA [l_?\]  pharyngealized
-<Multi_key> <dollar> <l> <underscore> <dead_circumflex>		: "l̑"	# X-SAMPA [l_^]  non-syllabic
+<Multi_key> <dollar> <l> <underscore> <dead_circumflex>		: "l̯"	# X-SAMPA [l_^]  non-syllabic
 <Multi_key> <dollar> <l> <underscore> <braceright>		: "l͊"	# X-SAMPA [l_}]  no audible release
 <Multi_key> <dollar> <l> <underscore> <A>			: "l̘"	# X-SAMPA [l_A]  advanced tongue root
 <Multi_key> <dollar> <l> <underscore> <a>			: "l̺"	# X-SAMPA [l_a]  apical
@@ -3314,7 +3314,7 @@ include "%L"
 <Multi_key> <dollar> <l> <dead_grave> <underscore> <0>		: "ɭ̥"	# X-SAMPA [l`_0]  voiceless
 <Multi_key> <dollar> <l> <dead_grave> <underscore> <greater>	: "ɭʼ"	# X-SAMPA [l`_>]  ejective
 <Multi_key> <dollar> <l> <dead_grave> <underscore> <question> <backslash>	: "ɭˤ"	# X-SAMPA [l`_?\]  pharyngealized
-<Multi_key> <dollar> <l> <dead_grave> <underscore> <dead_circumflex>	: "ɭ̑"	# X-SAMPA [l`_^]  non-syllabic
+<Multi_key> <dollar> <l> <dead_grave> <underscore> <dead_circumflex>	: "ɭ̯"	# X-SAMPA [l`_^]  non-syllabic
 <Multi_key> <dollar> <l> <dead_grave> <underscore> <braceright>	: "ɭ͊"	# X-SAMPA [l`_}]  no audible release
 <Multi_key> <dollar> <l> <dead_grave> <underscore> <A>		: "ɭ̘"	# X-SAMPA [l`_A]  advanced tongue root
 <Multi_key> <dollar> <l> <dead_grave> <underscore> <a>		: "ɭ̺"	# X-SAMPA [l`_a]  apical
@@ -3365,7 +3365,7 @@ include "%L"
 <Multi_key> <dollar> <l> <backslash> <underscore> <0>		: "ɺ̥"	# X-SAMPA [l\_0]  voiceless
 <Multi_key> <dollar> <l> <backslash> <underscore> <greater>	: "ɺʼ"	# X-SAMPA [l\_>]  ejective
 <Multi_key> <dollar> <l> <backslash> <underscore> <question> <backslash>	: "ɺˤ"	# X-SAMPA [l\_?\]  pharyngealized
-<Multi_key> <dollar> <l> <backslash> <underscore> <dead_circumflex>	: "ɺ̑"	# X-SAMPA [l\_^]  non-syllabic
+<Multi_key> <dollar> <l> <backslash> <underscore> <dead_circumflex>	: "ɺ̯"	# X-SAMPA [l\_^]  non-syllabic
 <Multi_key> <dollar> <l> <backslash> <underscore> <braceright>	: "ɺ͊"	# X-SAMPA [l\_}]  no audible release
 <Multi_key> <dollar> <l> <backslash> <underscore> <A>		: "ɺ̘"	# X-SAMPA [l\_A]  advanced tongue root
 <Multi_key> <dollar> <l> <backslash> <underscore> <a>		: "ɺ̺"	# X-SAMPA [l\_a]  apical
@@ -3416,7 +3416,7 @@ include "%L"
 <Multi_key> <dollar> <m> <underscore> <0>			: "m̥"	# X-SAMPA [m_0]  voiceless
 <Multi_key> <dollar> <m> <underscore> <greater>			: "mʼ"	# X-SAMPA [m_>]  ejective
 <Multi_key> <dollar> <m> <underscore> <question> <backslash>	: "mˤ"	# X-SAMPA [m_?\]  pharyngealized
-<Multi_key> <dollar> <m> <underscore> <dead_circumflex>		: "m̑"	# X-SAMPA [m_^]  non-syllabic
+<Multi_key> <dollar> <m> <underscore> <dead_circumflex>		: "m̯"	# X-SAMPA [m_^]  non-syllabic
 <Multi_key> <dollar> <m> <underscore> <braceright>		: "m͊"	# X-SAMPA [m_}]  no audible release
 <Multi_key> <dollar> <m> <underscore> <A>			: "m̘"	# X-SAMPA [m_A]  advanced tongue root
 <Multi_key> <dollar> <m> <underscore> <a>			: "m̺"	# X-SAMPA [m_a]  apical
@@ -3467,7 +3467,7 @@ include "%L"
 <Multi_key> <dollar> <n> <underscore> <0>			: "n̥"	# X-SAMPA [n_0]  voiceless
 <Multi_key> <dollar> <n> <underscore> <greater>			: "nʼ"	# X-SAMPA [n_>]  ejective
 <Multi_key> <dollar> <n> <underscore> <question> <backslash>	: "nˤ"	# X-SAMPA [n_?\]  pharyngealized
-<Multi_key> <dollar> <n> <underscore> <dead_circumflex>		: "n̑"	# X-SAMPA [n_^]  non-syllabic
+<Multi_key> <dollar> <n> <underscore> <dead_circumflex>		: "n̯"	# X-SAMPA [n_^]  non-syllabic
 <Multi_key> <dollar> <n> <underscore> <braceright>		: "n͊"	# X-SAMPA [n_}]  no audible release
 <Multi_key> <dollar> <n> <underscore> <A>			: "n̘"	# X-SAMPA [n_A]  advanced tongue root
 <Multi_key> <dollar> <n> <underscore> <a>			: "n̺"	# X-SAMPA [n_a]  apical
@@ -3517,7 +3517,7 @@ include "%L"
 <Multi_key> <dollar> <n> <dead_grave> <underscore> <0>		: "ɳ̥"	# X-SAMPA [n`_0]  voiceless
 <Multi_key> <dollar> <n> <dead_grave> <underscore> <greater>	: "ɳʼ"	# X-SAMPA [n`_>]  ejective
 <Multi_key> <dollar> <n> <dead_grave> <underscore> <question> <backslash>	: "ɳˤ"	# X-SAMPA [n`_?\]  pharyngealized
-<Multi_key> <dollar> <n> <dead_grave> <underscore> <dead_circumflex>	: "ɳ̑"	# X-SAMPA [n`_^]  non-syllabic
+<Multi_key> <dollar> <n> <dead_grave> <underscore> <dead_circumflex>	: "ɳ̯"	# X-SAMPA [n`_^]  non-syllabic
 <Multi_key> <dollar> <n> <dead_grave> <underscore> <braceright>	: "ɳ͊"	# X-SAMPA [n`_}]  no audible release
 <Multi_key> <dollar> <n> <dead_grave> <underscore> <A>		: "ɳ̘"	# X-SAMPA [n`_A]  advanced tongue root
 <Multi_key> <dollar> <n> <dead_grave> <underscore> <a>		: "ɳ̺"	# X-SAMPA [n`_a]  apical
@@ -3568,7 +3568,7 @@ include "%L"
 <Multi_key> <dollar> <o> <underscore> <0>			: "o̥"	# X-SAMPA [o_0]  voiceless
 <Multi_key> <dollar> <o> <underscore> <greater>			: "oʼ"	# X-SAMPA [o_>]  ejective
 <Multi_key> <dollar> <o> <underscore> <question> <backslash>	: "oˤ"	# X-SAMPA [o_?\]  pharyngealized
-<Multi_key> <dollar> <o> <underscore> <dead_circumflex>		: "ȏ"	U020f	# X-SAMPA [o_^]  non-syllabic
+<Multi_key> <dollar> <o> <underscore> <dead_circumflex>		: "o̯"	# X-SAMPA [o_^]  non-syllabic
 <Multi_key> <dollar> <o> <underscore> <braceright>		: "o͊"	# X-SAMPA [o_}]  no audible release
 <Multi_key> <dollar> <o> <underscore> <A>			: "o̘"	# X-SAMPA [o_A]  advanced tongue root
 <Multi_key> <dollar> <o> <underscore> <a>			: "o̺"	# X-SAMPA [o_a]  apical
@@ -3619,7 +3619,7 @@ include "%L"
 <Multi_key> <dollar> <p> <underscore> <0>			: "p̥"	# X-SAMPA [p_0]  voiceless
 <Multi_key> <dollar> <p> <underscore> <greater>			: "pʼ"	# X-SAMPA [p_>]  ejective
 <Multi_key> <dollar> <p> <underscore> <question> <backslash>	: "pˤ"	# X-SAMPA [p_?\]  pharyngealized
-<Multi_key> <dollar> <p> <underscore> <dead_circumflex>		: "p̑"	# X-SAMPA [p_^]  non-syllabic
+<Multi_key> <dollar> <p> <underscore> <dead_circumflex>		: "p̯"	# X-SAMPA [p_^]  non-syllabic
 <Multi_key> <dollar> <p> <underscore> <braceright>		: "p͊"	# X-SAMPA [p_}]  no audible release
 <Multi_key> <dollar> <p> <underscore> <A>			: "p̘"	# X-SAMPA [p_A]  advanced tongue root
 <Multi_key> <dollar> <p> <underscore> <a>			: "p̺"	# X-SAMPA [p_a]  apical
@@ -3670,7 +3670,7 @@ include "%L"
 <Multi_key> <dollar> <p> <backslash> <underscore> <0>		: "ɸ̥"	# X-SAMPA [p\_0]  voiceless
 <Multi_key> <dollar> <p> <backslash> <underscore> <greater>	: "ɸʼ"	# X-SAMPA [p\_>]  ejective
 <Multi_key> <dollar> <p> <backslash> <underscore> <question> <backslash>	: "ɸˤ"	# X-SAMPA [p\_?\]  pharyngealized
-<Multi_key> <dollar> <p> <backslash> <underscore> <dead_circumflex>	: "ɸ̑"	# X-SAMPA [p\_^]  non-syllabic
+<Multi_key> <dollar> <p> <backslash> <underscore> <dead_circumflex>	: "ɸ̯"	# X-SAMPA [p\_^]  non-syllabic
 <Multi_key> <dollar> <p> <backslash> <underscore> <braceright>	: "ɸ͊"	# X-SAMPA [p\_}]  no audible release
 <Multi_key> <dollar> <p> <backslash> <underscore> <A>		: "ɸ̘"	# X-SAMPA [p\_A]  advanced tongue root
 <Multi_key> <dollar> <p> <backslash> <underscore> <a>		: "ɸ̺"	# X-SAMPA [p\_a]  apical
@@ -3721,7 +3721,7 @@ include "%L"
 <Multi_key> <dollar> <q> <underscore> <0>			: "q̥"	# X-SAMPA [q_0]  voiceless
 <Multi_key> <dollar> <q> <underscore> <greater>			: "qʼ"	# X-SAMPA [q_>]  ejective
 <Multi_key> <dollar> <q> <underscore> <question> <backslash>	: "qˤ"	# X-SAMPA [q_?\]  pharyngealized
-<Multi_key> <dollar> <q> <underscore> <dead_circumflex>		: "q̑"	# X-SAMPA [q_^]  non-syllabic
+<Multi_key> <dollar> <q> <underscore> <dead_circumflex>		: "q̯"	# X-SAMPA [q_^]  non-syllabic
 <Multi_key> <dollar> <q> <underscore> <braceright>		: "q͊"	# X-SAMPA [q_}]  no audible release
 <Multi_key> <dollar> <q> <underscore> <A>			: "q̘"	# X-SAMPA [q_A]  advanced tongue root
 <Multi_key> <dollar> <q> <underscore> <a>			: "q̺"	# X-SAMPA [q_a]  apical
@@ -3772,7 +3772,7 @@ include "%L"
 <Multi_key> <dollar> <r> <underscore> <0>			: "r̥"	# X-SAMPA [r_0]  voiceless
 <Multi_key> <dollar> <r> <underscore> <greater>			: "rʼ"	# X-SAMPA [r_>]  ejective
 <Multi_key> <dollar> <r> <underscore> <question> <backslash>	: "rˤ"	# X-SAMPA [r_?\]  pharyngealized
-<Multi_key> <dollar> <r> <underscore> <dead_circumflex>		: "ȓ"	U0213	# X-SAMPA [r_^]  non-syllabic
+<Multi_key> <dollar> <r> <underscore> <dead_circumflex>		: "r̯"	# X-SAMPA [r_^]  non-syllabic
 <Multi_key> <dollar> <r> <underscore> <braceright>		: "r͊"	# X-SAMPA [r_}]  no audible release
 <Multi_key> <dollar> <r> <underscore> <A>			: "r̘"	# X-SAMPA [r_A]  advanced tongue root
 <Multi_key> <dollar> <r> <underscore> <a>			: "r̺"	# X-SAMPA [r_a]  apical
@@ -3822,7 +3822,7 @@ include "%L"
 <Multi_key> <dollar> <r> <dead_grave> <underscore> <0>		: "ɽ̥"	# X-SAMPA [r`_0]  voiceless
 <Multi_key> <dollar> <r> <dead_grave> <underscore> <greater>	: "ɽʼ"	# X-SAMPA [r`_>]  ejective
 <Multi_key> <dollar> <r> <dead_grave> <underscore> <question> <backslash>	: "ɽˤ"	# X-SAMPA [r`_?\]  pharyngealized
-<Multi_key> <dollar> <r> <dead_grave> <underscore> <dead_circumflex>	: "ɽ̑"	# X-SAMPA [r`_^]  non-syllabic
+<Multi_key> <dollar> <r> <dead_grave> <underscore> <dead_circumflex>	: "ɽ̯"	# X-SAMPA [r`_^]  non-syllabic
 <Multi_key> <dollar> <r> <dead_grave> <underscore> <braceright>	: "ɽ͊"	# X-SAMPA [r`_}]  no audible release
 <Multi_key> <dollar> <r> <dead_grave> <underscore> <A>		: "ɽ̘"	# X-SAMPA [r`_A]  advanced tongue root
 <Multi_key> <dollar> <r> <dead_grave> <underscore> <a>		: "ɽ̺"	# X-SAMPA [r`_a]  apical
@@ -3873,7 +3873,7 @@ include "%L"
 <Multi_key> <dollar> <r> <backslash> <underscore> <0>		: "ɹ̥"	# X-SAMPA [r\_0]  voiceless
 <Multi_key> <dollar> <r> <backslash> <underscore> <greater>	: "ɹʼ"	# X-SAMPA [r\_>]  ejective
 <Multi_key> <dollar> <r> <backslash> <underscore> <question> <backslash>	: "ɹˤ"	# X-SAMPA [r\_?\]  pharyngealized
-<Multi_key> <dollar> <r> <backslash> <underscore> <dead_circumflex>	: "ɹ̑"	# X-SAMPA [r\_^]  non-syllabic
+<Multi_key> <dollar> <r> <backslash> <underscore> <dead_circumflex>	: "ɹ̯"	# X-SAMPA [r\_^]  non-syllabic
 <Multi_key> <dollar> <r> <backslash> <underscore> <braceright>	: "ɹ͊"	# X-SAMPA [r\_}]  no audible release
 <Multi_key> <dollar> <r> <backslash> <underscore> <A>		: "ɹ̘"	# X-SAMPA [r\_A]  advanced tongue root
 <Multi_key> <dollar> <r> <backslash> <underscore> <a>		: "ɹ̺"	# X-SAMPA [r\_a]  apical
@@ -3923,7 +3923,7 @@ include "%L"
 <Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <0>	: "ɻ̥"	# X-SAMPA [r\`_0]  voiceless
 <Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <greater>	: "ɻʼ"	# X-SAMPA [r\`_>]  ejective
 <Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <question> <backslash>	: "ɻˤ"	# X-SAMPA [r\`_?\]  pharyngealized
-<Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <dead_circumflex>	: "ɻ̑"	# X-SAMPA [r\`_^]  non-syllabic
+<Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <dead_circumflex>	: "ɻ̯"	# X-SAMPA [r\`_^]  non-syllabic
 <Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <braceright>	: "ɻ͊"	# X-SAMPA [r\`_}]  no audible release
 <Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <A>	: "ɻ̘"	# X-SAMPA [r\`_A]  advanced tongue root
 <Multi_key> <dollar> <r> <backslash> <dead_grave> <underscore> <a>	: "ɻ̺"	# X-SAMPA [r\`_a]  apical
@@ -3974,7 +3974,7 @@ include "%L"
 <Multi_key> <dollar> <s> <underscore> <0>			: "s̥"	# X-SAMPA [s_0]  voiceless
 <Multi_key> <dollar> <s> <underscore> <greater>			: "sʼ"	# X-SAMPA [s_>]  ejective
 <Multi_key> <dollar> <s> <underscore> <question> <backslash>	: "sˤ"	# X-SAMPA [s_?\]  pharyngealized
-<Multi_key> <dollar> <s> <underscore> <dead_circumflex>		: "s̑"	# X-SAMPA [s_^]  non-syllabic
+<Multi_key> <dollar> <s> <underscore> <dead_circumflex>		: "s̯"	# X-SAMPA [s_^]  non-syllabic
 <Multi_key> <dollar> <s> <underscore> <braceright>		: "s͊"	# X-SAMPA [s_}]  no audible release
 <Multi_key> <dollar> <s> <underscore> <A>			: "s̘"	# X-SAMPA [s_A]  advanced tongue root
 <Multi_key> <dollar> <s> <underscore> <a>			: "s̺"	# X-SAMPA [s_a]  apical
@@ -4024,7 +4024,7 @@ include "%L"
 <Multi_key> <dollar> <s> <dead_grave> <underscore> <0>		: "ʂ̥"	# X-SAMPA [s`_0]  voiceless
 <Multi_key> <dollar> <s> <dead_grave> <underscore> <greater>	: "ʂʼ"	# X-SAMPA [s`_>]  ejective
 <Multi_key> <dollar> <s> <dead_grave> <underscore> <question> <backslash>	: "ʂˤ"	# X-SAMPA [s`_?\]  pharyngealized
-<Multi_key> <dollar> <s> <dead_grave> <underscore> <dead_circumflex>	: "ʂ̑"	# X-SAMPA [s`_^]  non-syllabic
+<Multi_key> <dollar> <s> <dead_grave> <underscore> <dead_circumflex>	: "ʂ̯"	# X-SAMPA [s`_^]  non-syllabic
 <Multi_key> <dollar> <s> <dead_grave> <underscore> <braceright>	: "ʂ͊"	# X-SAMPA [s`_}]  no audible release
 <Multi_key> <dollar> <s> <dead_grave> <underscore> <A>		: "ʂ̘"	# X-SAMPA [s`_A]  advanced tongue root
 <Multi_key> <dollar> <s> <dead_grave> <underscore> <a>		: "ʂ̺"	# X-SAMPA [s`_a]  apical
@@ -4075,7 +4075,7 @@ include "%L"
 <Multi_key> <dollar> <s> <backslash> <underscore> <0>		: "ɕ̥"	# X-SAMPA [s\_0]  voiceless
 <Multi_key> <dollar> <s> <backslash> <underscore> <greater>	: "ɕʼ"	# X-SAMPA [s\_>]  ejective
 <Multi_key> <dollar> <s> <backslash> <underscore> <question> <backslash>	: "ɕˤ"	# X-SAMPA [s\_?\]  pharyngealized
-<Multi_key> <dollar> <s> <backslash> <underscore> <dead_circumflex>	: "ɕ̑"	# X-SAMPA [s\_^]  non-syllabic
+<Multi_key> <dollar> <s> <backslash> <underscore> <dead_circumflex>	: "ɕ̯"	# X-SAMPA [s\_^]  non-syllabic
 <Multi_key> <dollar> <s> <backslash> <underscore> <braceright>	: "ɕ͊"	# X-SAMPA [s\_}]  no audible release
 <Multi_key> <dollar> <s> <backslash> <underscore> <A>		: "ɕ̘"	# X-SAMPA [s\_A]  advanced tongue root
 <Multi_key> <dollar> <s> <backslash> <underscore> <a>		: "ɕ̺"	# X-SAMPA [s\_a]  apical
@@ -4126,7 +4126,7 @@ include "%L"
 <Multi_key> <dollar> <t> <underscore> <0>			: "t̥"	# X-SAMPA [t_0]  voiceless
 <Multi_key> <dollar> <t> <underscore> <greater>			: "tʼ"	# X-SAMPA [t_>]  ejective
 <Multi_key> <dollar> <t> <underscore> <question> <backslash>	: "tˤ"	# X-SAMPA [t_?\]  pharyngealized
-<Multi_key> <dollar> <t> <underscore> <dead_circumflex>		: "t̑"	# X-SAMPA [t_^]  non-syllabic
+<Multi_key> <dollar> <t> <underscore> <dead_circumflex>		: "t̯"	# X-SAMPA [t_^]  non-syllabic
 <Multi_key> <dollar> <t> <underscore> <braceright>		: "t͊"	# X-SAMPA [t_}]  no audible release
 <Multi_key> <dollar> <t> <underscore> <A>			: "t̘"	# X-SAMPA [t_A]  advanced tongue root
 <Multi_key> <dollar> <t> <underscore> <a>			: "t̺"	# X-SAMPA [t_a]  apical
@@ -4176,7 +4176,7 @@ include "%L"
 <Multi_key> <dollar> <t> <dead_grave> <underscore> <0>		: "ʈ̥"	# X-SAMPA [t`_0]  voiceless
 <Multi_key> <dollar> <t> <dead_grave> <underscore> <greater>	: "ʈʼ"	# X-SAMPA [t`_>]  ejective
 <Multi_key> <dollar> <t> <dead_grave> <underscore> <question> <backslash>	: "ʈˤ"	# X-SAMPA [t`_?\]  pharyngealized
-<Multi_key> <dollar> <t> <dead_grave> <underscore> <dead_circumflex>	: "ʈ̑"	# X-SAMPA [t`_^]  non-syllabic
+<Multi_key> <dollar> <t> <dead_grave> <underscore> <dead_circumflex>	: "ʈ̯"	# X-SAMPA [t`_^]  non-syllabic
 <Multi_key> <dollar> <t> <dead_grave> <underscore> <braceright>	: "ʈ͊"	# X-SAMPA [t`_}]  no audible release
 <Multi_key> <dollar> <t> <dead_grave> <underscore> <A>		: "ʈ̘"	# X-SAMPA [t`_A]  advanced tongue root
 <Multi_key> <dollar> <t> <dead_grave> <underscore> <a>		: "ʈ̺"	# X-SAMPA [t`_a]  apical
@@ -4227,7 +4227,7 @@ include "%L"
 <Multi_key> <dollar> <u> <underscore> <0>			: "u̥"	# X-SAMPA [u_0]  voiceless
 <Multi_key> <dollar> <u> <underscore> <greater>			: "uʼ"	# X-SAMPA [u_>]  ejective
 <Multi_key> <dollar> <u> <underscore> <question> <backslash>	: "uˤ"	# X-SAMPA [u_?\]  pharyngealized
-<Multi_key> <dollar> <u> <underscore> <dead_circumflex>		: "ȗ"	U0217	# X-SAMPA [u_^]  non-syllabic
+<Multi_key> <dollar> <u> <underscore> <dead_circumflex>		: "u̯"	# X-SAMPA [u_^]  non-syllabic
 <Multi_key> <dollar> <u> <underscore> <braceright>		: "u͊"	# X-SAMPA [u_}]  no audible release
 <Multi_key> <dollar> <u> <underscore> <A>			: "u̘"	# X-SAMPA [u_A]  advanced tongue root
 <Multi_key> <dollar> <u> <underscore> <a>			: "u̺"	# X-SAMPA [u_a]  apical
@@ -4278,7 +4278,7 @@ include "%L"
 <Multi_key> <dollar> <v> <underscore> <0>			: "v̥"	# X-SAMPA [v_0]  voiceless
 <Multi_key> <dollar> <v> <underscore> <greater>			: "vʼ"	# X-SAMPA [v_>]  ejective
 <Multi_key> <dollar> <v> <underscore> <question> <backslash>	: "vˤ"	# X-SAMPA [v_?\]  pharyngealized
-<Multi_key> <dollar> <v> <underscore> <dead_circumflex>		: "v̑"	# X-SAMPA [v_^]  non-syllabic
+<Multi_key> <dollar> <v> <underscore> <dead_circumflex>		: "v̯"	# X-SAMPA [v_^]  non-syllabic
 <Multi_key> <dollar> <v> <underscore> <braceright>		: "v͊"	# X-SAMPA [v_}]  no audible release
 <Multi_key> <dollar> <v> <underscore> <A>			: "v̘"	# X-SAMPA [v_A]  advanced tongue root
 <Multi_key> <dollar> <v> <underscore> <a>			: "v̺"	# X-SAMPA [v_a]  apical
@@ -4329,7 +4329,7 @@ include "%L"
 <Multi_key> <dollar> <v> <backslash> <underscore> <0>		: "ʋ̥"	# X-SAMPA [v\_0]  voiceless
 <Multi_key> <dollar> <v> <backslash> <underscore> <greater>	: "ʋʼ"	# X-SAMPA [v\_>]  ejective
 <Multi_key> <dollar> <v> <backslash> <underscore> <question> <backslash>	: "ʋˤ"	# X-SAMPA [v\_?\]  pharyngealized
-<Multi_key> <dollar> <v> <backslash> <underscore> <dead_circumflex>	: "ʋ̑"	# X-SAMPA [v\_^]  non-syllabic
+<Multi_key> <dollar> <v> <backslash> <underscore> <dead_circumflex>	: "ʋ̯"	# X-SAMPA [v\_^]  non-syllabic
 <Multi_key> <dollar> <v> <backslash> <underscore> <braceright>	: "ʋ͊"	# X-SAMPA [v\_}]  no audible release
 <Multi_key> <dollar> <v> <backslash> <underscore> <A>		: "ʋ̘"	# X-SAMPA [v\_A]  advanced tongue root
 <Multi_key> <dollar> <v> <backslash> <underscore> <a>		: "ʋ̺"	# X-SAMPA [v\_a]  apical
@@ -4380,7 +4380,7 @@ include "%L"
 <Multi_key> <dollar> <w> <underscore> <0>			: "w̥"	# X-SAMPA [w_0]  voiceless
 <Multi_key> <dollar> <w> <underscore> <greater>			: "wʼ"	# X-SAMPA [w_>]  ejective
 <Multi_key> <dollar> <w> <underscore> <question> <backslash>	: "wˤ"	# X-SAMPA [w_?\]  pharyngealized
-<Multi_key> <dollar> <w> <underscore> <dead_circumflex>		: "w̑"	# X-SAMPA [w_^]  non-syllabic
+<Multi_key> <dollar> <w> <underscore> <dead_circumflex>		: "w̯"	# X-SAMPA [w_^]  non-syllabic
 <Multi_key> <dollar> <w> <underscore> <braceright>		: "w͊"	# X-SAMPA [w_}]  no audible release
 <Multi_key> <dollar> <w> <underscore> <A>			: "w̘"	# X-SAMPA [w_A]  advanced tongue root
 <Multi_key> <dollar> <w> <underscore> <a>			: "w̺"	# X-SAMPA [w_a]  apical
@@ -4431,7 +4431,7 @@ include "%L"
 <Multi_key> <dollar> <x> <underscore> <0>			: "x̥"	# X-SAMPA [x_0]  voiceless
 <Multi_key> <dollar> <x> <underscore> <greater>			: "xʼ"	# X-SAMPA [x_>]  ejective
 <Multi_key> <dollar> <x> <underscore> <question> <backslash>	: "xˤ"	# X-SAMPA [x_?\]  pharyngealized
-<Multi_key> <dollar> <x> <underscore> <dead_circumflex>		: "x̑"	# X-SAMPA [x_^]  non-syllabic
+<Multi_key> <dollar> <x> <underscore> <dead_circumflex>		: "x̯"	# X-SAMPA [x_^]  non-syllabic
 <Multi_key> <dollar> <x> <underscore> <braceright>		: "x͊"	# X-SAMPA [x_}]  no audible release
 <Multi_key> <dollar> <x> <underscore> <A>			: "x̘"	# X-SAMPA [x_A]  advanced tongue root
 <Multi_key> <dollar> <x> <underscore> <a>			: "x̺"	# X-SAMPA [x_a]  apical
@@ -4482,7 +4482,7 @@ include "%L"
 <Multi_key> <dollar> <x> <backslash> <underscore> <0>		: "ɧ̥"	# X-SAMPA [x\_0]  voiceless
 <Multi_key> <dollar> <x> <backslash> <underscore> <greater>	: "ɧʼ"	# X-SAMPA [x\_>]  ejective
 <Multi_key> <dollar> <x> <backslash> <underscore> <question> <backslash>	: "ɧˤ"	# X-SAMPA [x\_?\]  pharyngealized
-<Multi_key> <dollar> <x> <backslash> <underscore> <dead_circumflex>	: "ɧ̑"	# X-SAMPA [x\_^]  non-syllabic
+<Multi_key> <dollar> <x> <backslash> <underscore> <dead_circumflex>	: "ɧ̯"	# X-SAMPA [x\_^]  non-syllabic
 <Multi_key> <dollar> <x> <backslash> <underscore> <braceright>	: "ɧ͊"	# X-SAMPA [x\_}]  no audible release
 <Multi_key> <dollar> <x> <backslash> <underscore> <A>		: "ɧ̘"	# X-SAMPA [x\_A]  advanced tongue root
 <Multi_key> <dollar> <x> <backslash> <underscore> <a>		: "ɧ̺"	# X-SAMPA [x\_a]  apical
@@ -4533,7 +4533,7 @@ include "%L"
 <Multi_key> <dollar> <y> <underscore> <0>			: "y̥"	# X-SAMPA [y_0]  voiceless
 <Multi_key> <dollar> <y> <underscore> <greater>			: "yʼ"	# X-SAMPA [y_>]  ejective
 <Multi_key> <dollar> <y> <underscore> <question> <backslash>	: "yˤ"	# X-SAMPA [y_?\]  pharyngealized
-<Multi_key> <dollar> <y> <underscore> <dead_circumflex>		: "y̑"	# X-SAMPA [y_^]  non-syllabic
+<Multi_key> <dollar> <y> <underscore> <dead_circumflex>		: "y̯"	# X-SAMPA [y_^]  non-syllabic
 <Multi_key> <dollar> <y> <underscore> <braceright>		: "y͊"	# X-SAMPA [y_}]  no audible release
 <Multi_key> <dollar> <y> <underscore> <A>			: "y̘"	# X-SAMPA [y_A]  advanced tongue root
 <Multi_key> <dollar> <y> <underscore> <a>			: "y̺"	# X-SAMPA [y_a]  apical
@@ -4584,7 +4584,7 @@ include "%L"
 <Multi_key> <dollar> <z> <underscore> <0>			: "z̥"	# X-SAMPA [z_0]  voiceless
 <Multi_key> <dollar> <z> <underscore> <greater>			: "zʼ"	# X-SAMPA [z_>]  ejective
 <Multi_key> <dollar> <z> <underscore> <question> <backslash>	: "zˤ"	# X-SAMPA [z_?\]  pharyngealized
-<Multi_key> <dollar> <z> <underscore> <dead_circumflex>		: "z̑"	# X-SAMPA [z_^]  non-syllabic
+<Multi_key> <dollar> <z> <underscore> <dead_circumflex>		: "z̯"	# X-SAMPA [z_^]  non-syllabic
 <Multi_key> <dollar> <z> <underscore> <braceright>		: "z͊"	# X-SAMPA [z_}]  no audible release
 <Multi_key> <dollar> <z> <underscore> <A>			: "z̘"	# X-SAMPA [z_A]  advanced tongue root
 <Multi_key> <dollar> <z> <underscore> <a>			: "z̺"	# X-SAMPA [z_a]  apical
@@ -4634,7 +4634,7 @@ include "%L"
 <Multi_key> <dollar> <z> <dead_grave> <underscore> <0>		: "ʐ̥"	# X-SAMPA [z`_0]  voiceless
 <Multi_key> <dollar> <z> <dead_grave> <underscore> <greater>	: "ʐʼ"	# X-SAMPA [z`_>]  ejective
 <Multi_key> <dollar> <z> <dead_grave> <underscore> <question> <backslash>	: "ʐˤ"	# X-SAMPA [z`_?\]  pharyngealized
-<Multi_key> <dollar> <z> <dead_grave> <underscore> <dead_circumflex>	: "ʐ̑"	# X-SAMPA [z`_^]  non-syllabic
+<Multi_key> <dollar> <z> <dead_grave> <underscore> <dead_circumflex>	: "ʐ̯"	# X-SAMPA [z`_^]  non-syllabic
 <Multi_key> <dollar> <z> <dead_grave> <underscore> <braceright>	: "ʐ͊"	# X-SAMPA [z`_}]  no audible release
 <Multi_key> <dollar> <z> <dead_grave> <underscore> <A>		: "ʐ̘"	# X-SAMPA [z`_A]  advanced tongue root
 <Multi_key> <dollar> <z> <dead_grave> <underscore> <a>		: "ʐ̺"	# X-SAMPA [z`_a]  apical
@@ -4685,7 +4685,7 @@ include "%L"
 <Multi_key> <dollar> <z> <backslash> <underscore> <0>		: "ʑ̥"	# X-SAMPA [z\_0]  voiceless
 <Multi_key> <dollar> <z> <backslash> <underscore> <greater>	: "ʑʼ"	# X-SAMPA [z\_>]  ejective
 <Multi_key> <dollar> <z> <backslash> <underscore> <question> <backslash>	: "ʑˤ"	# X-SAMPA [z\_?\]  pharyngealized
-<Multi_key> <dollar> <z> <backslash> <underscore> <dead_circumflex>	: "ʑ̑"	# X-SAMPA [z\_^]  non-syllabic
+<Multi_key> <dollar> <z> <backslash> <underscore> <dead_circumflex>	: "ʑ̯"	# X-SAMPA [z\_^]  non-syllabic
 <Multi_key> <dollar> <z> <backslash> <underscore> <braceright>	: "ʑ͊"	# X-SAMPA [z\_}]  no audible release
 <Multi_key> <dollar> <z> <backslash> <underscore> <A>		: "ʑ̘"	# X-SAMPA [z\_A]  advanced tongue root
 <Multi_key> <dollar> <z> <backslash> <underscore> <a>		: "ʑ̺"	# X-SAMPA [z\_a]  apical
@@ -4736,7 +4736,7 @@ include "%L"
 <Multi_key> <dollar> <A> <underscore> <0>			: "ɑ̥"	# X-SAMPA [A_0]  voiceless
 <Multi_key> <dollar> <A> <underscore> <greater>			: "ɑʼ"	# X-SAMPA [A_>]  ejective
 <Multi_key> <dollar> <A> <underscore> <question> <backslash>	: "ɑˤ"	# X-SAMPA [A_?\]  pharyngealized
-<Multi_key> <dollar> <A> <underscore> <dead_circumflex>		: "ɑ̑"	# X-SAMPA [A_^]  non-syllabic
+<Multi_key> <dollar> <A> <underscore> <dead_circumflex>		: "ɑ̯"	# X-SAMPA [A_^]  non-syllabic
 <Multi_key> <dollar> <A> <underscore> <braceright>		: "ɑ͊"	# X-SAMPA [A_}]  no audible release
 <Multi_key> <dollar> <A> <underscore> <A>			: "ɑ̘"	# X-SAMPA [A_A]  advanced tongue root
 <Multi_key> <dollar> <A> <underscore> <a>			: "ɑ̺"	# X-SAMPA [A_a]  apical
@@ -4787,7 +4787,7 @@ include "%L"
 <Multi_key> <dollar> <B> <underscore> <0>			: "β̥"	# X-SAMPA [B_0]  voiceless
 <Multi_key> <dollar> <B> <underscore> <greater>			: "βʼ"	# X-SAMPA [B_>]  ejective
 <Multi_key> <dollar> <B> <underscore> <question> <backslash>	: "βˤ"	# X-SAMPA [B_?\]  pharyngealized
-<Multi_key> <dollar> <B> <underscore> <dead_circumflex>		: "β̑"	# X-SAMPA [B_^]  non-syllabic
+<Multi_key> <dollar> <B> <underscore> <dead_circumflex>		: "β̯"	# X-SAMPA [B_^]  non-syllabic
 <Multi_key> <dollar> <B> <underscore> <braceright>		: "β͊"	# X-SAMPA [B_}]  no audible release
 <Multi_key> <dollar> <B> <underscore> <A>			: "β̘"	# X-SAMPA [B_A]  advanced tongue root
 <Multi_key> <dollar> <B> <underscore> <a>			: "β̺"	# X-SAMPA [B_a]  apical
@@ -4838,7 +4838,7 @@ include "%L"
 <Multi_key> <dollar> <B> <backslash> <underscore> <0>		: "ʙ̥"	# X-SAMPA [B\_0]  voiceless
 <Multi_key> <dollar> <B> <backslash> <underscore> <greater>	: "ʙʼ"	# X-SAMPA [B\_>]  ejective
 <Multi_key> <dollar> <B> <backslash> <underscore> <question> <backslash>	: "ʙˤ"	# X-SAMPA [B\_?\]  pharyngealized
-<Multi_key> <dollar> <B> <backslash> <underscore> <dead_circumflex>	: "ʙ̑"	# X-SAMPA [B\_^]  non-syllabic
+<Multi_key> <dollar> <B> <backslash> <underscore> <dead_circumflex>	: "ʙ̯"	# X-SAMPA [B\_^]  non-syllabic
 <Multi_key> <dollar> <B> <backslash> <underscore> <braceright>	: "ʙ͊"	# X-SAMPA [B\_}]  no audible release
 <Multi_key> <dollar> <B> <backslash> <underscore> <A>		: "ʙ̘"	# X-SAMPA [B\_A]  advanced tongue root
 <Multi_key> <dollar> <B> <backslash> <underscore> <a>		: "ʙ̺"	# X-SAMPA [B\_a]  apical
@@ -4889,7 +4889,7 @@ include "%L"
 <Multi_key> <dollar> <C> <underscore> <0>			: "ç̥"	# X-SAMPA [C_0]  voiceless
 <Multi_key> <dollar> <C> <underscore> <greater>			: "çʼ"	# X-SAMPA [C_>]  ejective
 <Multi_key> <dollar> <C> <underscore> <question> <backslash>	: "çˤ"	# X-SAMPA [C_?\]  pharyngealized
-<Multi_key> <dollar> <C> <underscore> <dead_circumflex>		: "ç̑"	# X-SAMPA [C_^]  non-syllabic
+<Multi_key> <dollar> <C> <underscore> <dead_circumflex>		: "ç̯"	# X-SAMPA [C_^]  non-syllabic
 <Multi_key> <dollar> <C> <underscore> <braceright>		: "ç͊"	# X-SAMPA [C_}]  no audible release
 <Multi_key> <dollar> <C> <underscore> <A>			: "ç̘"	# X-SAMPA [C_A]  advanced tongue root
 <Multi_key> <dollar> <C> <underscore> <a>			: "ç̺"	# X-SAMPA [C_a]  apical
@@ -4940,7 +4940,7 @@ include "%L"
 <Multi_key> <dollar> <D> <underscore> <0>			: "ð̥"	# X-SAMPA [D_0]  voiceless
 <Multi_key> <dollar> <D> <underscore> <greater>			: "ðʼ"	# X-SAMPA [D_>]  ejective
 <Multi_key> <dollar> <D> <underscore> <question> <backslash>	: "ðˤ"	# X-SAMPA [D_?\]  pharyngealized
-<Multi_key> <dollar> <D> <underscore> <dead_circumflex>		: "ð̑"	# X-SAMPA [D_^]  non-syllabic
+<Multi_key> <dollar> <D> <underscore> <dead_circumflex>		: "ð̯"	# X-SAMPA [D_^]  non-syllabic
 <Multi_key> <dollar> <D> <underscore> <braceright>		: "ð͊"	# X-SAMPA [D_}]  no audible release
 <Multi_key> <dollar> <D> <underscore> <A>			: "ð̘"	# X-SAMPA [D_A]  advanced tongue root
 <Multi_key> <dollar> <D> <underscore> <a>			: "ð̺"	# X-SAMPA [D_a]  apical
@@ -4991,7 +4991,7 @@ include "%L"
 <Multi_key> <dollar> <E> <underscore> <0>			: "ɛ̥"	# X-SAMPA [E_0]  voiceless
 <Multi_key> <dollar> <E> <underscore> <greater>			: "ɛʼ"	# X-SAMPA [E_>]  ejective
 <Multi_key> <dollar> <E> <underscore> <question> <backslash>	: "ɛˤ"	# X-SAMPA [E_?\]  pharyngealized
-<Multi_key> <dollar> <E> <underscore> <dead_circumflex>		: "ɛ̑"	# X-SAMPA [E_^]  non-syllabic
+<Multi_key> <dollar> <E> <underscore> <dead_circumflex>		: "ɛ̯"	# X-SAMPA [E_^]  non-syllabic
 <Multi_key> <dollar> <E> <underscore> <braceright>		: "ɛ͊"	# X-SAMPA [E_}]  no audible release
 <Multi_key> <dollar> <E> <underscore> <A>			: "ɛ̘"	# X-SAMPA [E_A]  advanced tongue root
 <Multi_key> <dollar> <E> <underscore> <a>			: "ɛ̺"	# X-SAMPA [E_a]  apical
@@ -5042,7 +5042,7 @@ include "%L"
 <Multi_key> <dollar> <F> <underscore> <0>			: "ɱ̥"	# X-SAMPA [F_0]  voiceless
 <Multi_key> <dollar> <F> <underscore> <greater>			: "ɱʼ"	# X-SAMPA [F_>]  ejective
 <Multi_key> <dollar> <F> <underscore> <question> <backslash>	: "ɱˤ"	# X-SAMPA [F_?\]  pharyngealized
-<Multi_key> <dollar> <F> <underscore> <dead_circumflex>		: "ɱ̑"	# X-SAMPA [F_^]  non-syllabic
+<Multi_key> <dollar> <F> <underscore> <dead_circumflex>		: "ɱ̯"	# X-SAMPA [F_^]  non-syllabic
 <Multi_key> <dollar> <F> <underscore> <braceright>		: "ɱ͊"	# X-SAMPA [F_}]  no audible release
 <Multi_key> <dollar> <F> <underscore> <A>			: "ɱ̘"	# X-SAMPA [F_A]  advanced tongue root
 <Multi_key> <dollar> <F> <underscore> <a>			: "ɱ̺"	# X-SAMPA [F_a]  apical
@@ -5093,7 +5093,7 @@ include "%L"
 <Multi_key> <dollar> <G> <underscore> <0>			: "ɣ̥"	# X-SAMPA [G_0]  voiceless
 <Multi_key> <dollar> <G> <underscore> <greater>			: "ɣʼ"	# X-SAMPA [G_>]  ejective
 <Multi_key> <dollar> <G> <underscore> <question> <backslash>	: "ɣˤ"	# X-SAMPA [G_?\]  pharyngealized
-<Multi_key> <dollar> <G> <underscore> <dead_circumflex>		: "ɣ̑"	# X-SAMPA [G_^]  non-syllabic
+<Multi_key> <dollar> <G> <underscore> <dead_circumflex>		: "ɣ̯"	# X-SAMPA [G_^]  non-syllabic
 <Multi_key> <dollar> <G> <underscore> <braceright>		: "ɣ͊"	# X-SAMPA [G_}]  no audible release
 <Multi_key> <dollar> <G> <underscore> <A>			: "ɣ̘"	# X-SAMPA [G_A]  advanced tongue root
 <Multi_key> <dollar> <G> <underscore> <a>			: "ɣ̺"	# X-SAMPA [G_a]  apical
@@ -5144,7 +5144,7 @@ include "%L"
 <Multi_key> <dollar> <G> <backslash> <underscore> <0>		: "ɢ̥"	# X-SAMPA [G\_0]  voiceless
 <Multi_key> <dollar> <G> <backslash> <underscore> <greater>	: "ɢʼ"	# X-SAMPA [G\_>]  ejective
 <Multi_key> <dollar> <G> <backslash> <underscore> <question> <backslash>	: "ɢˤ"	# X-SAMPA [G\_?\]  pharyngealized
-<Multi_key> <dollar> <G> <backslash> <underscore> <dead_circumflex>	: "ɢ̑"	# X-SAMPA [G\_^]  non-syllabic
+<Multi_key> <dollar> <G> <backslash> <underscore> <dead_circumflex>	: "ɢ̯"	# X-SAMPA [G\_^]  non-syllabic
 <Multi_key> <dollar> <G> <backslash> <underscore> <braceright>	: "ɢ͊"	# X-SAMPA [G\_}]  no audible release
 <Multi_key> <dollar> <G> <backslash> <underscore> <A>		: "ɢ̘"	# X-SAMPA [G\_A]  advanced tongue root
 <Multi_key> <dollar> <G> <backslash> <underscore> <a>		: "ɢ̺"	# X-SAMPA [G\_a]  apical
@@ -5195,7 +5195,7 @@ include "%L"
 <Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <0>	: "ʛ̥"	# X-SAMPA [G\_<_0]  voiceless
 <Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <greater>	: "ʛʼ"	# X-SAMPA [G\_<_>]  ejective
 <Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <question> <backslash>	: "ʛˤ"	# X-SAMPA [G\_<_?\]  pharyngealized
-<Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <dead_circumflex>	: "ʛ̑"	# X-SAMPA [G\_<_^]  non-syllabic
+<Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <dead_circumflex>	: "ʛ̯"	# X-SAMPA [G\_<_^]  non-syllabic
 <Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <braceright>	: "ʛ͊"	# X-SAMPA [G\_<_}]  no audible release
 <Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <A>	: "ʛ̘"	# X-SAMPA [G\_<_A]  advanced tongue root
 <Multi_key> <dollar> <G> <backslash> <underscore> <less> <underscore> <a>	: "ʛ̺"	# X-SAMPA [G\_<_a]  apical
@@ -5246,7 +5246,7 @@ include "%L"
 <Multi_key> <dollar> <H> <underscore> <0>			: "ɥ̥"	# X-SAMPA [H_0]  voiceless
 <Multi_key> <dollar> <H> <underscore> <greater>			: "ɥʼ"	# X-SAMPA [H_>]  ejective
 <Multi_key> <dollar> <H> <underscore> <question> <backslash>	: "ɥˤ"	# X-SAMPA [H_?\]  pharyngealized
-<Multi_key> <dollar> <H> <underscore> <dead_circumflex>		: "ɥ̑"	# X-SAMPA [H_^]  non-syllabic
+<Multi_key> <dollar> <H> <underscore> <dead_circumflex>		: "ɥ̯"	# X-SAMPA [H_^]  non-syllabic
 <Multi_key> <dollar> <H> <underscore> <braceright>		: "ɥ͊"	# X-SAMPA [H_}]  no audible release
 <Multi_key> <dollar> <H> <underscore> <A>			: "ɥ̘"	# X-SAMPA [H_A]  advanced tongue root
 <Multi_key> <dollar> <H> <underscore> <a>			: "ɥ̺"	# X-SAMPA [H_a]  apical
@@ -5297,7 +5297,7 @@ include "%L"
 <Multi_key> <dollar> <H> <backslash> <underscore> <0>		: "ʜ̥"	# X-SAMPA [H\_0]  voiceless
 <Multi_key> <dollar> <H> <backslash> <underscore> <greater>	: "ʜʼ"	# X-SAMPA [H\_>]  ejective
 <Multi_key> <dollar> <H> <backslash> <underscore> <question> <backslash>	: "ʜˤ"	# X-SAMPA [H\_?\]  pharyngealized
-<Multi_key> <dollar> <H> <backslash> <underscore> <dead_circumflex>	: "ʜ̑"	# X-SAMPA [H\_^]  non-syllabic
+<Multi_key> <dollar> <H> <backslash> <underscore> <dead_circumflex>	: "ʜ̯"	# X-SAMPA [H\_^]  non-syllabic
 <Multi_key> <dollar> <H> <backslash> <underscore> <braceright>	: "ʜ͊"	# X-SAMPA [H\_}]  no audible release
 <Multi_key> <dollar> <H> <backslash> <underscore> <A>		: "ʜ̘"	# X-SAMPA [H\_A]  advanced tongue root
 <Multi_key> <dollar> <H> <backslash> <underscore> <a>		: "ʜ̺"	# X-SAMPA [H\_a]  apical
@@ -5348,7 +5348,7 @@ include "%L"
 <Multi_key> <dollar> <I> <underscore> <0>			: "ɪ̥"	# X-SAMPA [I_0]  voiceless
 <Multi_key> <dollar> <I> <underscore> <greater>			: "ɪʼ"	# X-SAMPA [I_>]  ejective
 <Multi_key> <dollar> <I> <underscore> <question> <backslash>	: "ɪˤ"	# X-SAMPA [I_?\]  pharyngealized
-<Multi_key> <dollar> <I> <underscore> <dead_circumflex>		: "ɪ̑"	# X-SAMPA [I_^]  non-syllabic
+<Multi_key> <dollar> <I> <underscore> <dead_circumflex>		: "ɪ̯"	# X-SAMPA [I_^]  non-syllabic
 <Multi_key> <dollar> <I> <underscore> <braceright>		: "ɪ͊"	# X-SAMPA [I_}]  no audible release
 <Multi_key> <dollar> <I> <underscore> <A>			: "ɪ̘"	# X-SAMPA [I_A]  advanced tongue root
 <Multi_key> <dollar> <I> <underscore> <a>			: "ɪ̺"	# X-SAMPA [I_a]  apical
@@ -5399,7 +5399,7 @@ include "%L"
 <Multi_key> <dollar> <I> <backslash> <underscore> <0>		: "ᵻ̥"	# X-SAMPA [I\_0]  voiceless
 <Multi_key> <dollar> <I> <backslash> <underscore> <greater>	: "ᵻʼ"	# X-SAMPA [I\_>]  ejective
 <Multi_key> <dollar> <I> <backslash> <underscore> <question> <backslash>	: "ᵻˤ"	# X-SAMPA [I\_?\]  pharyngealized
-<Multi_key> <dollar> <I> <backslash> <underscore> <dead_circumflex>	: "ᵻ̑"	# X-SAMPA [I\_^]  non-syllabic
+<Multi_key> <dollar> <I> <backslash> <underscore> <dead_circumflex>	: "ᵻ̯"	# X-SAMPA [I\_^]  non-syllabic
 <Multi_key> <dollar> <I> <backslash> <underscore> <braceright>	: "ᵻ͊"	# X-SAMPA [I\_}]  no audible release
 <Multi_key> <dollar> <I> <backslash> <underscore> <A>		: "ᵻ̘"	# X-SAMPA [I\_A]  advanced tongue root
 <Multi_key> <dollar> <I> <backslash> <underscore> <a>		: "ᵻ̺"	# X-SAMPA [I\_a]  apical
@@ -5450,7 +5450,7 @@ include "%L"
 <Multi_key> <dollar> <J> <underscore> <0>			: "ɲ̥"	# X-SAMPA [J_0]  voiceless
 <Multi_key> <dollar> <J> <underscore> <greater>			: "ɲʼ"	# X-SAMPA [J_>]  ejective
 <Multi_key> <dollar> <J> <underscore> <question> <backslash>	: "ɲˤ"	# X-SAMPA [J_?\]  pharyngealized
-<Multi_key> <dollar> <J> <underscore> <dead_circumflex>		: "ɲ̑"	# X-SAMPA [J_^]  non-syllabic
+<Multi_key> <dollar> <J> <underscore> <dead_circumflex>		: "ɲ̯"	# X-SAMPA [J_^]  non-syllabic
 <Multi_key> <dollar> <J> <underscore> <braceright>		: "ɲ͊"	# X-SAMPA [J_}]  no audible release
 <Multi_key> <dollar> <J> <underscore> <A>			: "ɲ̘"	# X-SAMPA [J_A]  advanced tongue root
 <Multi_key> <dollar> <J> <underscore> <a>			: "ɲ̺"	# X-SAMPA [J_a]  apical
@@ -5501,7 +5501,7 @@ include "%L"
 <Multi_key> <dollar> <J> <backslash> <underscore> <0>		: "ɟ̥"	# X-SAMPA [J\_0]  voiceless
 <Multi_key> <dollar> <J> <backslash> <underscore> <greater>	: "ɟʼ"	# X-SAMPA [J\_>]  ejective
 <Multi_key> <dollar> <J> <backslash> <underscore> <question> <backslash>	: "ɟˤ"	# X-SAMPA [J\_?\]  pharyngealized
-<Multi_key> <dollar> <J> <backslash> <underscore> <dead_circumflex>	: "ɟ̑"	# X-SAMPA [J\_^]  non-syllabic
+<Multi_key> <dollar> <J> <backslash> <underscore> <dead_circumflex>	: "ɟ̯"	# X-SAMPA [J\_^]  non-syllabic
 <Multi_key> <dollar> <J> <backslash> <underscore> <braceright>	: "ɟ͊"	# X-SAMPA [J\_}]  no audible release
 <Multi_key> <dollar> <J> <backslash> <underscore> <A>		: "ɟ̘"	# X-SAMPA [J\_A]  advanced tongue root
 <Multi_key> <dollar> <J> <backslash> <underscore> <a>		: "ɟ̺"	# X-SAMPA [J\_a]  apical
@@ -5552,7 +5552,7 @@ include "%L"
 <Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <0>	: "ʄ̥"	# X-SAMPA [J\_<_0]  voiceless
 <Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <greater>	: "ʄʼ"	# X-SAMPA [J\_<_>]  ejective
 <Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <question> <backslash>	: "ʄˤ"	# X-SAMPA [J\_<_?\]  pharyngealized
-<Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <dead_circumflex>	: "ʄ̑"	# X-SAMPA [J\_<_^]  non-syllabic
+<Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <dead_circumflex>	: "ʄ̯"	# X-SAMPA [J\_<_^]  non-syllabic
 <Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <braceright>	: "ʄ͊"	# X-SAMPA [J\_<_}]  no audible release
 <Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <A>	: "ʄ̘"	# X-SAMPA [J\_<_A]  advanced tongue root
 <Multi_key> <dollar> <J> <backslash> <underscore> <less> <underscore> <a>	: "ʄ̺"	# X-SAMPA [J\_<_a]  apical
@@ -5603,7 +5603,7 @@ include "%L"
 <Multi_key> <dollar> <K> <underscore> <0>			: "ɬ̥"	# X-SAMPA [K_0]  voiceless
 <Multi_key> <dollar> <K> <underscore> <greater>			: "ɬʼ"	# X-SAMPA [K_>]  ejective
 <Multi_key> <dollar> <K> <underscore> <question> <backslash>	: "ɬˤ"	# X-SAMPA [K_?\]  pharyngealized
-<Multi_key> <dollar> <K> <underscore> <dead_circumflex>		: "ɬ̑"	# X-SAMPA [K_^]  non-syllabic
+<Multi_key> <dollar> <K> <underscore> <dead_circumflex>		: "ɬ̯"	# X-SAMPA [K_^]  non-syllabic
 <Multi_key> <dollar> <K> <underscore> <braceright>		: "ɬ͊"	# X-SAMPA [K_}]  no audible release
 <Multi_key> <dollar> <K> <underscore> <A>			: "ɬ̘"	# X-SAMPA [K_A]  advanced tongue root
 <Multi_key> <dollar> <K> <underscore> <a>			: "ɬ̺"	# X-SAMPA [K_a]  apical
@@ -5654,7 +5654,7 @@ include "%L"
 <Multi_key> <dollar> <K> <backslash> <underscore> <0>		: "ɮ̥"	# X-SAMPA [K\_0]  voiceless
 <Multi_key> <dollar> <K> <backslash> <underscore> <greater>	: "ɮʼ"	# X-SAMPA [K\_>]  ejective
 <Multi_key> <dollar> <K> <backslash> <underscore> <question> <backslash>	: "ɮˤ"	# X-SAMPA [K\_?\]  pharyngealized
-<Multi_key> <dollar> <K> <backslash> <underscore> <dead_circumflex>	: "ɮ̑"	# X-SAMPA [K\_^]  non-syllabic
+<Multi_key> <dollar> <K> <backslash> <underscore> <dead_circumflex>	: "ɮ̯"	# X-SAMPA [K\_^]  non-syllabic
 <Multi_key> <dollar> <K> <backslash> <underscore> <braceright>	: "ɮ͊"	# X-SAMPA [K\_}]  no audible release
 <Multi_key> <dollar> <K> <backslash> <underscore> <A>		: "ɮ̘"	# X-SAMPA [K\_A]  advanced tongue root
 <Multi_key> <dollar> <K> <backslash> <underscore> <a>		: "ɮ̺"	# X-SAMPA [K\_a]  apical
@@ -5705,7 +5705,7 @@ include "%L"
 <Multi_key> <dollar> <L> <underscore> <0>			: "ʎ̥"	# X-SAMPA [L_0]  voiceless
 <Multi_key> <dollar> <L> <underscore> <greater>			: "ʎʼ"	# X-SAMPA [L_>]  ejective
 <Multi_key> <dollar> <L> <underscore> <question> <backslash>	: "ʎˤ"	# X-SAMPA [L_?\]  pharyngealized
-<Multi_key> <dollar> <L> <underscore> <dead_circumflex>		: "ʎ̑"	# X-SAMPA [L_^]  non-syllabic
+<Multi_key> <dollar> <L> <underscore> <dead_circumflex>		: "ʎ̯"	# X-SAMPA [L_^]  non-syllabic
 <Multi_key> <dollar> <L> <underscore> <braceright>		: "ʎ͊"	# X-SAMPA [L_}]  no audible release
 <Multi_key> <dollar> <L> <underscore> <A>			: "ʎ̘"	# X-SAMPA [L_A]  advanced tongue root
 <Multi_key> <dollar> <L> <underscore> <a>			: "ʎ̺"	# X-SAMPA [L_a]  apical
@@ -5756,7 +5756,7 @@ include "%L"
 <Multi_key> <dollar> <L> <backslash> <underscore> <0>		: "ʟ̥"	# X-SAMPA [L\_0]  voiceless
 <Multi_key> <dollar> <L> <backslash> <underscore> <greater>	: "ʟʼ"	# X-SAMPA [L\_>]  ejective
 <Multi_key> <dollar> <L> <backslash> <underscore> <question> <backslash>	: "ʟˤ"	# X-SAMPA [L\_?\]  pharyngealized
-<Multi_key> <dollar> <L> <backslash> <underscore> <dead_circumflex>	: "ʟ̑"	# X-SAMPA [L\_^]  non-syllabic
+<Multi_key> <dollar> <L> <backslash> <underscore> <dead_circumflex>	: "ʟ̯"	# X-SAMPA [L\_^]  non-syllabic
 <Multi_key> <dollar> <L> <backslash> <underscore> <braceright>	: "ʟ͊"	# X-SAMPA [L\_}]  no audible release
 <Multi_key> <dollar> <L> <backslash> <underscore> <A>		: "ʟ̘"	# X-SAMPA [L\_A]  advanced tongue root
 <Multi_key> <dollar> <L> <backslash> <underscore> <a>		: "ʟ̺"	# X-SAMPA [L\_a]  apical
@@ -5807,7 +5807,7 @@ include "%L"
 <Multi_key> <dollar> <M> <underscore> <0>			: "ɯ̥"	# X-SAMPA [M_0]  voiceless
 <Multi_key> <dollar> <M> <underscore> <greater>			: "ɯʼ"	# X-SAMPA [M_>]  ejective
 <Multi_key> <dollar> <M> <underscore> <question> <backslash>	: "ɯˤ"	# X-SAMPA [M_?\]  pharyngealized
-<Multi_key> <dollar> <M> <underscore> <dead_circumflex>		: "ɯ̑"	# X-SAMPA [M_^]  non-syllabic
+<Multi_key> <dollar> <M> <underscore> <dead_circumflex>		: "ɯ̯"	# X-SAMPA [M_^]  non-syllabic
 <Multi_key> <dollar> <M> <underscore> <braceright>		: "ɯ͊"	# X-SAMPA [M_}]  no audible release
 <Multi_key> <dollar> <M> <underscore> <A>			: "ɯ̘"	# X-SAMPA [M_A]  advanced tongue root
 <Multi_key> <dollar> <M> <underscore> <a>			: "ɯ̺"	# X-SAMPA [M_a]  apical
@@ -5858,7 +5858,7 @@ include "%L"
 <Multi_key> <dollar> <M> <backslash> <underscore> <0>		: "ɰ̥"	# X-SAMPA [M\_0]  voiceless
 <Multi_key> <dollar> <M> <backslash> <underscore> <greater>	: "ɰʼ"	# X-SAMPA [M\_>]  ejective
 <Multi_key> <dollar> <M> <backslash> <underscore> <question> <backslash>	: "ɰˤ"	# X-SAMPA [M\_?\]  pharyngealized
-<Multi_key> <dollar> <M> <backslash> <underscore> <dead_circumflex>	: "ɰ̑"	# X-SAMPA [M\_^]  non-syllabic
+<Multi_key> <dollar> <M> <backslash> <underscore> <dead_circumflex>	: "ɰ̯"	# X-SAMPA [M\_^]  non-syllabic
 <Multi_key> <dollar> <M> <backslash> <underscore> <braceright>	: "ɰ͊"	# X-SAMPA [M\_}]  no audible release
 <Multi_key> <dollar> <M> <backslash> <underscore> <A>		: "ɰ̘"	# X-SAMPA [M\_A]  advanced tongue root
 <Multi_key> <dollar> <M> <backslash> <underscore> <a>		: "ɰ̺"	# X-SAMPA [M\_a]  apical
@@ -5909,7 +5909,7 @@ include "%L"
 <Multi_key> <dollar> <N> <underscore> <0>			: "ŋ̥"	# X-SAMPA [N_0]  voiceless
 <Multi_key> <dollar> <N> <underscore> <greater>			: "ŋʼ"	# X-SAMPA [N_>]  ejective
 <Multi_key> <dollar> <N> <underscore> <question> <backslash>	: "ŋˤ"	# X-SAMPA [N_?\]  pharyngealized
-<Multi_key> <dollar> <N> <underscore> <dead_circumflex>		: "ŋ̑"	# X-SAMPA [N_^]  non-syllabic
+<Multi_key> <dollar> <N> <underscore> <dead_circumflex>		: "ŋ̯"	# X-SAMPA [N_^]  non-syllabic
 <Multi_key> <dollar> <N> <underscore> <braceright>		: "ŋ͊"	# X-SAMPA [N_}]  no audible release
 <Multi_key> <dollar> <N> <underscore> <A>			: "ŋ̘"	# X-SAMPA [N_A]  advanced tongue root
 <Multi_key> <dollar> <N> <underscore> <a>			: "ŋ̺"	# X-SAMPA [N_a]  apical
@@ -5960,7 +5960,7 @@ include "%L"
 <Multi_key> <dollar> <N> <backslash> <underscore> <0>		: "ɴ̥"	# X-SAMPA [N\_0]  voiceless
 <Multi_key> <dollar> <N> <backslash> <underscore> <greater>	: "ɴʼ"	# X-SAMPA [N\_>]  ejective
 <Multi_key> <dollar> <N> <backslash> <underscore> <question> <backslash>	: "ɴˤ"	# X-SAMPA [N\_?\]  pharyngealized
-<Multi_key> <dollar> <N> <backslash> <underscore> <dead_circumflex>	: "ɴ̑"	# X-SAMPA [N\_^]  non-syllabic
+<Multi_key> <dollar> <N> <backslash> <underscore> <dead_circumflex>	: "ɴ̯"	# X-SAMPA [N\_^]  non-syllabic
 <Multi_key> <dollar> <N> <backslash> <underscore> <braceright>	: "ɴ͊"	# X-SAMPA [N\_}]  no audible release
 <Multi_key> <dollar> <N> <backslash> <underscore> <A>		: "ɴ̘"	# X-SAMPA [N\_A]  advanced tongue root
 <Multi_key> <dollar> <N> <backslash> <underscore> <a>		: "ɴ̺"	# X-SAMPA [N\_a]  apical
@@ -6011,7 +6011,7 @@ include "%L"
 <Multi_key> <dollar> <O> <underscore> <0>			: "ɔ̥"	# X-SAMPA [O_0]  voiceless
 <Multi_key> <dollar> <O> <underscore> <greater>			: "ɔʼ"	# X-SAMPA [O_>]  ejective
 <Multi_key> <dollar> <O> <underscore> <question> <backslash>	: "ɔˤ"	# X-SAMPA [O_?\]  pharyngealized
-<Multi_key> <dollar> <O> <underscore> <dead_circumflex>		: "ɔ̑"	# X-SAMPA [O_^]  non-syllabic
+<Multi_key> <dollar> <O> <underscore> <dead_circumflex>		: "ɔ̯"	# X-SAMPA [O_^]  non-syllabic
 <Multi_key> <dollar> <O> <underscore> <braceright>		: "ɔ͊"	# X-SAMPA [O_}]  no audible release
 <Multi_key> <dollar> <O> <underscore> <A>			: "ɔ̘"	# X-SAMPA [O_A]  advanced tongue root
 <Multi_key> <dollar> <O> <underscore> <a>			: "ɔ̺"	# X-SAMPA [O_a]  apical
@@ -6062,7 +6062,7 @@ include "%L"
 <Multi_key> <dollar> <O> <backslash> <underscore> <0>		: "ʘ̥"	# X-SAMPA [O\_0]  voiceless
 <Multi_key> <dollar> <O> <backslash> <underscore> <greater>	: "ʘʼ"	# X-SAMPA [O\_>]  ejective
 <Multi_key> <dollar> <O> <backslash> <underscore> <question> <backslash>	: "ʘˤ"	# X-SAMPA [O\_?\]  pharyngealized
-<Multi_key> <dollar> <O> <backslash> <underscore> <dead_circumflex>	: "ʘ̑"	# X-SAMPA [O\_^]  non-syllabic
+<Multi_key> <dollar> <O> <backslash> <underscore> <dead_circumflex>	: "ʘ̯"	# X-SAMPA [O\_^]  non-syllabic
 <Multi_key> <dollar> <O> <backslash> <underscore> <braceright>	: "ʘ͊"	# X-SAMPA [O\_}]  no audible release
 <Multi_key> <dollar> <O> <backslash> <underscore> <A>		: "ʘ̘"	# X-SAMPA [O\_A]  advanced tongue root
 <Multi_key> <dollar> <O> <backslash> <underscore> <a>		: "ʘ̺"	# X-SAMPA [O\_a]  apical
@@ -6113,7 +6113,7 @@ include "%L"
 <Multi_key> <dollar> <P> <underscore> <0>			: "ʋ̥"	# X-SAMPA [P_0]  voiceless
 <Multi_key> <dollar> <P> <underscore> <greater>			: "ʋʼ"	# X-SAMPA [P_>]  ejective
 <Multi_key> <dollar> <P> <underscore> <question> <backslash>	: "ʋˤ"	# X-SAMPA [P_?\]  pharyngealized
-<Multi_key> <dollar> <P> <underscore> <dead_circumflex>		: "ʋ̑"	# X-SAMPA [P_^]  non-syllabic
+<Multi_key> <dollar> <P> <underscore> <dead_circumflex>		: "ʋ̯"	# X-SAMPA [P_^]  non-syllabic
 <Multi_key> <dollar> <P> <underscore> <braceright>		: "ʋ͊"	# X-SAMPA [P_}]  no audible release
 <Multi_key> <dollar> <P> <underscore> <A>			: "ʋ̘"	# X-SAMPA [P_A]  advanced tongue root
 <Multi_key> <dollar> <P> <underscore> <a>			: "ʋ̺"	# X-SAMPA [P_a]  apical
@@ -6164,7 +6164,7 @@ include "%L"
 <Multi_key> <dollar> <Q> <underscore> <0>			: "ɒ̥"	# X-SAMPA [Q_0]  voiceless
 <Multi_key> <dollar> <Q> <underscore> <greater>			: "ɒʼ"	# X-SAMPA [Q_>]  ejective
 <Multi_key> <dollar> <Q> <underscore> <question> <backslash>	: "ɒˤ"	# X-SAMPA [Q_?\]  pharyngealized
-<Multi_key> <dollar> <Q> <underscore> <dead_circumflex>		: "ɒ̑"	# X-SAMPA [Q_^]  non-syllabic
+<Multi_key> <dollar> <Q> <underscore> <dead_circumflex>		: "ɒ̯"	# X-SAMPA [Q_^]  non-syllabic
 <Multi_key> <dollar> <Q> <underscore> <braceright>		: "ɒ͊"	# X-SAMPA [Q_}]  no audible release
 <Multi_key> <dollar> <Q> <underscore> <A>			: "ɒ̘"	# X-SAMPA [Q_A]  advanced tongue root
 <Multi_key> <dollar> <Q> <underscore> <a>			: "ɒ̺"	# X-SAMPA [Q_a]  apical
@@ -6215,7 +6215,7 @@ include "%L"
 <Multi_key> <dollar> <R> <underscore> <0>			: "ʁ̥"	# X-SAMPA [R_0]  voiceless
 <Multi_key> <dollar> <R> <underscore> <greater>			: "ʁʼ"	# X-SAMPA [R_>]  ejective
 <Multi_key> <dollar> <R> <underscore> <question> <backslash>	: "ʁˤ"	# X-SAMPA [R_?\]  pharyngealized
-<Multi_key> <dollar> <R> <underscore> <dead_circumflex>		: "ʁ̑"	# X-SAMPA [R_^]  non-syllabic
+<Multi_key> <dollar> <R> <underscore> <dead_circumflex>		: "ʁ̯"	# X-SAMPA [R_^]  non-syllabic
 <Multi_key> <dollar> <R> <underscore> <braceright>		: "ʁ͊"	# X-SAMPA [R_}]  no audible release
 <Multi_key> <dollar> <R> <underscore> <A>			: "ʁ̘"	# X-SAMPA [R_A]  advanced tongue root
 <Multi_key> <dollar> <R> <underscore> <a>			: "ʁ̺"	# X-SAMPA [R_a]  apical
@@ -6266,7 +6266,7 @@ include "%L"
 <Multi_key> <dollar> <R> <backslash> <underscore> <0>		: "ʀ̥"	# X-SAMPA [R\_0]  voiceless
 <Multi_key> <dollar> <R> <backslash> <underscore> <greater>	: "ʀʼ"	# X-SAMPA [R\_>]  ejective
 <Multi_key> <dollar> <R> <backslash> <underscore> <question> <backslash>	: "ʀˤ"	# X-SAMPA [R\_?\]  pharyngealized
-<Multi_key> <dollar> <R> <backslash> <underscore> <dead_circumflex>	: "ʀ̑"	# X-SAMPA [R\_^]  non-syllabic
+<Multi_key> <dollar> <R> <backslash> <underscore> <dead_circumflex>	: "ʀ̯"	# X-SAMPA [R\_^]  non-syllabic
 <Multi_key> <dollar> <R> <backslash> <underscore> <braceright>	: "ʀ͊"	# X-SAMPA [R\_}]  no audible release
 <Multi_key> <dollar> <R> <backslash> <underscore> <A>		: "ʀ̘"	# X-SAMPA [R\_A]  advanced tongue root
 <Multi_key> <dollar> <R> <backslash> <underscore> <a>		: "ʀ̺"	# X-SAMPA [R\_a]  apical
@@ -6317,7 +6317,7 @@ include "%L"
 <Multi_key> <dollar> <S> <underscore> <0>			: "ʃ̥"	# X-SAMPA [S_0]  voiceless
 <Multi_key> <dollar> <S> <underscore> <greater>			: "ʃʼ"	# X-SAMPA [S_>]  ejective
 <Multi_key> <dollar> <S> <underscore> <question> <backslash>	: "ʃˤ"	# X-SAMPA [S_?\]  pharyngealized
-<Multi_key> <dollar> <S> <underscore> <dead_circumflex>		: "ʃ̑"	# X-SAMPA [S_^]  non-syllabic
+<Multi_key> <dollar> <S> <underscore> <dead_circumflex>		: "ʃ̯"	# X-SAMPA [S_^]  non-syllabic
 <Multi_key> <dollar> <S> <underscore> <braceright>		: "ʃ͊"	# X-SAMPA [S_}]  no audible release
 <Multi_key> <dollar> <S> <underscore> <A>			: "ʃ̘"	# X-SAMPA [S_A]  advanced tongue root
 <Multi_key> <dollar> <S> <underscore> <a>			: "ʃ̺"	# X-SAMPA [S_a]  apical
@@ -6368,7 +6368,7 @@ include "%L"
 <Multi_key> <dollar> <T> <underscore> <0>			: "θ̥"	# X-SAMPA [T_0]  voiceless
 <Multi_key> <dollar> <T> <underscore> <greater>			: "θʼ"	# X-SAMPA [T_>]  ejective
 <Multi_key> <dollar> <T> <underscore> <question> <backslash>	: "θˤ"	# X-SAMPA [T_?\]  pharyngealized
-<Multi_key> <dollar> <T> <underscore> <dead_circumflex>		: "θ̑"	# X-SAMPA [T_^]  non-syllabic
+<Multi_key> <dollar> <T> <underscore> <dead_circumflex>		: "θ̯"	# X-SAMPA [T_^]  non-syllabic
 <Multi_key> <dollar> <T> <underscore> <braceright>		: "θ͊"	# X-SAMPA [T_}]  no audible release
 <Multi_key> <dollar> <T> <underscore> <A>			: "θ̘"	# X-SAMPA [T_A]  advanced tongue root
 <Multi_key> <dollar> <T> <underscore> <a>			: "θ̺"	# X-SAMPA [T_a]  apical
@@ -6419,7 +6419,7 @@ include "%L"
 <Multi_key> <dollar> <U> <underscore> <0>			: "ʊ̥"	# X-SAMPA [U_0]  voiceless
 <Multi_key> <dollar> <U> <underscore> <greater>			: "ʊʼ"	# X-SAMPA [U_>]  ejective
 <Multi_key> <dollar> <U> <underscore> <question> <backslash>	: "ʊˤ"	# X-SAMPA [U_?\]  pharyngealized
-<Multi_key> <dollar> <U> <underscore> <dead_circumflex>		: "ʊ̑"	# X-SAMPA [U_^]  non-syllabic
+<Multi_key> <dollar> <U> <underscore> <dead_circumflex>		: "ʊ̯"	# X-SAMPA [U_^]  non-syllabic
 <Multi_key> <dollar> <U> <underscore> <braceright>		: "ʊ͊"	# X-SAMPA [U_}]  no audible release
 <Multi_key> <dollar> <U> <underscore> <A>			: "ʊ̘"	# X-SAMPA [U_A]  advanced tongue root
 <Multi_key> <dollar> <U> <underscore> <a>			: "ʊ̺"	# X-SAMPA [U_a]  apical
@@ -6470,7 +6470,7 @@ include "%L"
 <Multi_key> <dollar> <U> <backslash> <underscore> <0>		: "ᵿ̥"	# X-SAMPA [U\_0]  voiceless
 <Multi_key> <dollar> <U> <backslash> <underscore> <greater>	: "ᵿʼ"	# X-SAMPA [U\_>]  ejective
 <Multi_key> <dollar> <U> <backslash> <underscore> <question> <backslash>	: "ᵿˤ"	# X-SAMPA [U\_?\]  pharyngealized
-<Multi_key> <dollar> <U> <backslash> <underscore> <dead_circumflex>	: "ᵿ̑"	# X-SAMPA [U\_^]  non-syllabic
+<Multi_key> <dollar> <U> <backslash> <underscore> <dead_circumflex>	: "ᵿ̯"	# X-SAMPA [U\_^]  non-syllabic
 <Multi_key> <dollar> <U> <backslash> <underscore> <braceright>	: "ᵿ͊"	# X-SAMPA [U\_}]  no audible release
 <Multi_key> <dollar> <U> <backslash> <underscore> <A>		: "ᵿ̘"	# X-SAMPA [U\_A]  advanced tongue root
 <Multi_key> <dollar> <U> <backslash> <underscore> <a>		: "ᵿ̺"	# X-SAMPA [U\_a]  apical
@@ -6521,7 +6521,7 @@ include "%L"
 <Multi_key> <dollar> <V> <underscore> <0>			: "ʌ̥"	# X-SAMPA [V_0]  voiceless
 <Multi_key> <dollar> <V> <underscore> <greater>			: "ʌʼ"	# X-SAMPA [V_>]  ejective
 <Multi_key> <dollar> <V> <underscore> <question> <backslash>	: "ʌˤ"	# X-SAMPA [V_?\]  pharyngealized
-<Multi_key> <dollar> <V> <underscore> <dead_circumflex>		: "ʌ̑"	# X-SAMPA [V_^]  non-syllabic
+<Multi_key> <dollar> <V> <underscore> <dead_circumflex>		: "ʌ̯"	# X-SAMPA [V_^]  non-syllabic
 <Multi_key> <dollar> <V> <underscore> <braceright>		: "ʌ͊"	# X-SAMPA [V_}]  no audible release
 <Multi_key> <dollar> <V> <underscore> <A>			: "ʌ̘"	# X-SAMPA [V_A]  advanced tongue root
 <Multi_key> <dollar> <V> <underscore> <a>			: "ʌ̺"	# X-SAMPA [V_a]  apical
@@ -6572,7 +6572,7 @@ include "%L"
 <Multi_key> <dollar> <W> <underscore> <0>			: "ʍ̥"	# X-SAMPA [W_0]  voiceless
 <Multi_key> <dollar> <W> <underscore> <greater>			: "ʍʼ"	# X-SAMPA [W_>]  ejective
 <Multi_key> <dollar> <W> <underscore> <question> <backslash>	: "ʍˤ"	# X-SAMPA [W_?\]  pharyngealized
-<Multi_key> <dollar> <W> <underscore> <dead_circumflex>		: "ʍ̑"	# X-SAMPA [W_^]  non-syllabic
+<Multi_key> <dollar> <W> <underscore> <dead_circumflex>		: "ʍ̯"	# X-SAMPA [W_^]  non-syllabic
 <Multi_key> <dollar> <W> <underscore> <braceright>		: "ʍ͊"	# X-SAMPA [W_}]  no audible release
 <Multi_key> <dollar> <W> <underscore> <A>			: "ʍ̘"	# X-SAMPA [W_A]  advanced tongue root
 <Multi_key> <dollar> <W> <underscore> <a>			: "ʍ̺"	# X-SAMPA [W_a]  apical
@@ -6623,7 +6623,7 @@ include "%L"
 <Multi_key> <dollar> <X> <underscore> <0>			: "χ̥"	# X-SAMPA [X_0]  voiceless
 <Multi_key> <dollar> <X> <underscore> <greater>			: "χʼ"	# X-SAMPA [X_>]  ejective
 <Multi_key> <dollar> <X> <underscore> <question> <backslash>	: "χˤ"	# X-SAMPA [X_?\]  pharyngealized
-<Multi_key> <dollar> <X> <underscore> <dead_circumflex>		: "χ̑"	# X-SAMPA [X_^]  non-syllabic
+<Multi_key> <dollar> <X> <underscore> <dead_circumflex>		: "χ̯"	# X-SAMPA [X_^]  non-syllabic
 <Multi_key> <dollar> <X> <underscore> <braceright>		: "χ͊"	# X-SAMPA [X_}]  no audible release
 <Multi_key> <dollar> <X> <underscore> <A>			: "χ̘"	# X-SAMPA [X_A]  advanced tongue root
 <Multi_key> <dollar> <X> <underscore> <a>			: "χ̺"	# X-SAMPA [X_a]  apical
@@ -6674,7 +6674,7 @@ include "%L"
 <Multi_key> <dollar> <X> <backslash> <underscore> <0>		: "ħ̥"	# X-SAMPA [X\_0]  voiceless
 <Multi_key> <dollar> <X> <backslash> <underscore> <greater>	: "ħʼ"	# X-SAMPA [X\_>]  ejective
 <Multi_key> <dollar> <X> <backslash> <underscore> <question> <backslash>	: "ħˤ"	# X-SAMPA [X\_?\]  pharyngealized
-<Multi_key> <dollar> <X> <backslash> <underscore> <dead_circumflex>	: "ħ̑"	# X-SAMPA [X\_^]  non-syllabic
+<Multi_key> <dollar> <X> <backslash> <underscore> <dead_circumflex>	: "ħ̯"	# X-SAMPA [X\_^]  non-syllabic
 <Multi_key> <dollar> <X> <backslash> <underscore> <braceright>	: "ħ͊"	# X-SAMPA [X\_}]  no audible release
 <Multi_key> <dollar> <X> <backslash> <underscore> <A>		: "ħ̘"	# X-SAMPA [X\_A]  advanced tongue root
 <Multi_key> <dollar> <X> <backslash> <underscore> <a>		: "ħ̺"	# X-SAMPA [X\_a]  apical
@@ -6725,7 +6725,7 @@ include "%L"
 <Multi_key> <dollar> <Y> <underscore> <0>			: "ʏ̥"	# X-SAMPA [Y_0]  voiceless
 <Multi_key> <dollar> <Y> <underscore> <greater>			: "ʏʼ"	# X-SAMPA [Y_>]  ejective
 <Multi_key> <dollar> <Y> <underscore> <question> <backslash>	: "ʏˤ"	# X-SAMPA [Y_?\]  pharyngealized
-<Multi_key> <dollar> <Y> <underscore> <dead_circumflex>		: "ʏ̑"	# X-SAMPA [Y_^]  non-syllabic
+<Multi_key> <dollar> <Y> <underscore> <dead_circumflex>		: "ʏ̯"	# X-SAMPA [Y_^]  non-syllabic
 <Multi_key> <dollar> <Y> <underscore> <braceright>		: "ʏ͊"	# X-SAMPA [Y_}]  no audible release
 <Multi_key> <dollar> <Y> <underscore> <A>			: "ʏ̘"	# X-SAMPA [Y_A]  advanced tongue root
 <Multi_key> <dollar> <Y> <underscore> <a>			: "ʏ̺"	# X-SAMPA [Y_a]  apical
@@ -6776,7 +6776,7 @@ include "%L"
 <Multi_key> <dollar> <Z> <underscore> <0>			: "ʒ̥"	# X-SAMPA [Z_0]  voiceless
 <Multi_key> <dollar> <Z> <underscore> <greater>			: "ʒʼ"	# X-SAMPA [Z_>]  ejective
 <Multi_key> <dollar> <Z> <underscore> <question> <backslash>	: "ʒˤ"	# X-SAMPA [Z_?\]  pharyngealized
-<Multi_key> <dollar> <Z> <underscore> <dead_circumflex>		: "ʒ̑"	# X-SAMPA [Z_^]  non-syllabic
+<Multi_key> <dollar> <Z> <underscore> <dead_circumflex>		: "ʒ̯"	# X-SAMPA [Z_^]  non-syllabic
 <Multi_key> <dollar> <Z> <underscore> <braceright>		: "ʒ͊"	# X-SAMPA [Z_}]  no audible release
 <Multi_key> <dollar> <Z> <underscore> <A>			: "ʒ̘"	# X-SAMPA [Z_A]  advanced tongue root
 <Multi_key> <dollar> <Z> <underscore> <a>			: "ʒ̺"	# X-SAMPA [Z_a]  apical
@@ -6830,7 +6830,7 @@ include "%L"
 <Multi_key> <dollar> <apostrophe> <underscore> <0>		: "ʲ̥"	# X-SAMPA ['_0]  voiceless
 <Multi_key> <dollar> <apostrophe> <underscore> <greater>		: "ʲʼ"	# X-SAMPA ['_>]  ejective
 <Multi_key> <dollar> <apostrophe> <underscore> <question> <backslash>	: "ʲˤ"	# X-SAMPA ['_?\]  pharyngealized
-<Multi_key> <dollar> <apostrophe> <underscore> <dead_circumflex>	: "ʲ̑"	# X-SAMPA ['_^]  non-syllabic
+<Multi_key> <dollar> <apostrophe> <underscore> <dead_circumflex>	: "ʲ̯"	# X-SAMPA ['_^]  non-syllabic
 <Multi_key> <dollar> <apostrophe> <underscore> <braceright>	: "ʲ͊"	# X-SAMPA ['_}]  no audible release
 <Multi_key> <dollar> <apostrophe> <underscore> <A>		: "ʲ̘"	# X-SAMPA ['_A]  advanced tongue root
 <Multi_key> <dollar> <apostrophe> <underscore> <a>		: "ʲ̺"	# X-SAMPA ['_a]  apical
@@ -6883,7 +6883,7 @@ include "%L"
 <Multi_key> <dollar> <at> <underscore> <0>			: "ə̥"	# X-SAMPA [@_0]  voiceless
 <Multi_key> <dollar> <at> <underscore> <greater>			: "əʼ"	# X-SAMPA [@_>]  ejective
 <Multi_key> <dollar> <at> <underscore> <question> <backslash>	: "əˤ"	# X-SAMPA [@_?\]  pharyngealized
-<Multi_key> <dollar> <at> <underscore> <dead_circumflex>		: "ə̑"	# X-SAMPA [@_^]  non-syllabic
+<Multi_key> <dollar> <at> <underscore> <dead_circumflex>		: "ə̯"	# X-SAMPA [@_^]  non-syllabic
 <Multi_key> <dollar> <at> <underscore> <braceright>		: "ə͊"	# X-SAMPA [@_}]  no audible release
 <Multi_key> <dollar> <at> <underscore> <A>			: "ə̘"	# X-SAMPA [@_A]  advanced tongue root
 <Multi_key> <dollar> <at> <underscore> <a>			: "ə̺"	# X-SAMPA [@_a]  apical
@@ -6933,7 +6933,7 @@ include "%L"
 <Multi_key> <dollar> <at> <backslash> <underscore> <0>		: "ɘ̥"	# X-SAMPA [@\_0]  voiceless
 <Multi_key> <dollar> <at> <backslash> <underscore> <greater>	: "ɘʼ"	# X-SAMPA [@\_>]  ejective
 <Multi_key> <dollar> <at> <backslash> <underscore> <question> <backslash>	: "ɘˤ"	# X-SAMPA [@\_?\]  pharyngealized
-<Multi_key> <dollar> <at> <backslash> <underscore> <dead_circumflex>	: "ɘ̑"	# X-SAMPA [@\_^]  non-syllabic
+<Multi_key> <dollar> <at> <backslash> <underscore> <dead_circumflex>	: "ɘ̯"	# X-SAMPA [@\_^]  non-syllabic
 <Multi_key> <dollar> <at> <backslash> <underscore> <braceright>	: "ɘ͊"	# X-SAMPA [@\_}]  no audible release
 <Multi_key> <dollar> <at> <backslash> <underscore> <A>		: "ɘ̘"	# X-SAMPA [@\_A]  advanced tongue root
 <Multi_key> <dollar> <at> <backslash> <underscore> <a>		: "ɘ̺"	# X-SAMPA [@\_a]  apical
@@ -6984,7 +6984,7 @@ include "%L"
 <Multi_key> <dollar> <at> <dead_grave> <underscore> <0>		: "ɚ̥"	# X-SAMPA [@`_0]  voiceless
 <Multi_key> <dollar> <at> <dead_grave> <underscore> <greater>	: "ɚʼ"	# X-SAMPA [@`_>]  ejective
 <Multi_key> <dollar> <at> <dead_grave> <underscore> <question> <backslash>	: "ɚˤ"	# X-SAMPA [@`_?\]  pharyngealized
-<Multi_key> <dollar> <at> <dead_grave> <underscore> <dead_circumflex>	: "ɚ̑"	# X-SAMPA [@`_^]  non-syllabic
+<Multi_key> <dollar> <at> <dead_grave> <underscore> <dead_circumflex>	: "ɚ̯"	# X-SAMPA [@`_^]  non-syllabic
 <Multi_key> <dollar> <at> <dead_grave> <underscore> <braceright>	: "ɚ͊"	# X-SAMPA [@`_}]  no audible release
 <Multi_key> <dollar> <at> <dead_grave> <underscore> <A>		: "ɚ̘"	# X-SAMPA [@`_A]  advanced tongue root
 <Multi_key> <dollar> <at> <dead_grave> <underscore> <a>		: "ɚ̺"	# X-SAMPA [@`_a]  apical
@@ -7035,7 +7035,7 @@ include "%L"
 <Multi_key> <dollar> <braceleft> <underscore> <0>		: "æ̥"	# X-SAMPA [{_0]  voiceless
 <Multi_key> <dollar> <braceleft> <underscore> <greater>		: "æʼ"	# X-SAMPA [{_>]  ejective
 <Multi_key> <dollar> <braceleft> <underscore> <question> <backslash>	: "æˤ"	# X-SAMPA [{_?\]  pharyngealized
-<Multi_key> <dollar> <braceleft> <underscore> <dead_circumflex>	: "æ̑"	# X-SAMPA [{_^]  non-syllabic
+<Multi_key> <dollar> <braceleft> <underscore> <dead_circumflex>	: "æ̯"	# X-SAMPA [{_^]  non-syllabic
 <Multi_key> <dollar> <braceleft> <underscore> <braceright>	: "æ͊"	# X-SAMPA [{_}]  no audible release
 <Multi_key> <dollar> <braceleft> <underscore> <A>		: "æ̘"	# X-SAMPA [{_A]  advanced tongue root
 <Multi_key> <dollar> <braceleft> <underscore> <a>		: "æ̺"	# X-SAMPA [{_a]  apical
@@ -7086,7 +7086,7 @@ include "%L"
 <Multi_key> <dollar> <braceright> <underscore> <0>		: "ʉ̥"	# X-SAMPA [}_0]  voiceless
 <Multi_key> <dollar> <braceright> <underscore> <greater>		: "ʉʼ"	# X-SAMPA [}_>]  ejective
 <Multi_key> <dollar> <braceright> <underscore> <question> <backslash>	: "ʉˤ"	# X-SAMPA [}_?\]  pharyngealized
-<Multi_key> <dollar> <braceright> <underscore> <dead_circumflex>	: "ʉ̑"	# X-SAMPA [}_^]  non-syllabic
+<Multi_key> <dollar> <braceright> <underscore> <dead_circumflex>	: "ʉ̯"	# X-SAMPA [}_^]  non-syllabic
 <Multi_key> <dollar> <braceright> <underscore> <braceright>	: "ʉ͊"	# X-SAMPA [}_}]  no audible release
 <Multi_key> <dollar> <braceright> <underscore> <A>		: "ʉ̘"	# X-SAMPA [}_A]  advanced tongue root
 <Multi_key> <dollar> <braceright> <underscore> <a>		: "ʉ̺"	# X-SAMPA [}_a]  apical
@@ -7137,7 +7137,7 @@ include "%L"
 <Multi_key> <dollar> <1> <underscore> <0>			: "ɨ̥"	# X-SAMPA [1_0]  voiceless
 <Multi_key> <dollar> <1> <underscore> <greater>			: "ɨʼ"	# X-SAMPA [1_>]  ejective
 <Multi_key> <dollar> <1> <underscore> <question> <backslash>	: "ɨˤ"	# X-SAMPA [1_?\]  pharyngealized
-<Multi_key> <dollar> <1> <underscore> <dead_circumflex>		: "ɨ̑"	# X-SAMPA [1_^]  non-syllabic
+<Multi_key> <dollar> <1> <underscore> <dead_circumflex>		: "ɨ̯"	# X-SAMPA [1_^]  non-syllabic
 <Multi_key> <dollar> <1> <underscore> <braceright>		: "ɨ͊"	# X-SAMPA [1_}]  no audible release
 <Multi_key> <dollar> <1> <underscore> <A>			: "ɨ̘"	# X-SAMPA [1_A]  advanced tongue root
 <Multi_key> <dollar> <1> <underscore> <a>			: "ɨ̺"	# X-SAMPA [1_a]  apical
@@ -7188,7 +7188,7 @@ include "%L"
 <Multi_key> <dollar> <2> <underscore> <0>			: "ø̥"	# X-SAMPA [2_0]  voiceless
 <Multi_key> <dollar> <2> <underscore> <greater>			: "øʼ"	# X-SAMPA [2_>]  ejective
 <Multi_key> <dollar> <2> <underscore> <question> <backslash>	: "øˤ"	# X-SAMPA [2_?\]  pharyngealized
-<Multi_key> <dollar> <2> <underscore> <dead_circumflex>		: "ø̑"	# X-SAMPA [2_^]  non-syllabic
+<Multi_key> <dollar> <2> <underscore> <dead_circumflex>		: "ø̯"	# X-SAMPA [2_^]  non-syllabic
 <Multi_key> <dollar> <2> <underscore> <braceright>		: "ø͊"	# X-SAMPA [2_}]  no audible release
 <Multi_key> <dollar> <2> <underscore> <A>			: "ø̘"	# X-SAMPA [2_A]  advanced tongue root
 <Multi_key> <dollar> <2> <underscore> <a>			: "ø̺"	# X-SAMPA [2_a]  apical
@@ -7239,7 +7239,7 @@ include "%L"
 <Multi_key> <dollar> <3> <underscore> <0>			: "ɜ̥"	# X-SAMPA [3_0]  voiceless
 <Multi_key> <dollar> <3> <underscore> <greater>			: "ɜʼ"	# X-SAMPA [3_>]  ejective
 <Multi_key> <dollar> <3> <underscore> <question> <backslash>	: "ɜˤ"	# X-SAMPA [3_?\]  pharyngealized
-<Multi_key> <dollar> <3> <underscore> <dead_circumflex>		: "ɜ̑"	# X-SAMPA [3_^]  non-syllabic
+<Multi_key> <dollar> <3> <underscore> <dead_circumflex>		: "ɜ̯"	# X-SAMPA [3_^]  non-syllabic
 <Multi_key> <dollar> <3> <underscore> <braceright>		: "ɜ͊"	# X-SAMPA [3_}]  no audible release
 <Multi_key> <dollar> <3> <underscore> <A>			: "ɜ̘"	# X-SAMPA [3_A]  advanced tongue root
 <Multi_key> <dollar> <3> <underscore> <a>			: "ɜ̺"	# X-SAMPA [3_a]  apical
@@ -7289,7 +7289,7 @@ include "%L"
 <Multi_key> <dollar> <3> <backslash> <underscore> <0>		: "ɞ̥"	# X-SAMPA [3\_0]  voiceless
 <Multi_key> <dollar> <3> <backslash> <underscore> <greater>	: "ɞʼ"	# X-SAMPA [3\_>]  ejective
 <Multi_key> <dollar> <3> <backslash> <underscore> <question> <backslash>	: "ɞˤ"	# X-SAMPA [3\_?\]  pharyngealized
-<Multi_key> <dollar> <3> <backslash> <underscore> <dead_circumflex>	: "ɞ̑"	# X-SAMPA [3\_^]  non-syllabic
+<Multi_key> <dollar> <3> <backslash> <underscore> <dead_circumflex>	: "ɞ̯"	# X-SAMPA [3\_^]  non-syllabic
 <Multi_key> <dollar> <3> <backslash> <underscore> <braceright>	: "ɞ͊"	# X-SAMPA [3\_}]  no audible release
 <Multi_key> <dollar> <3> <backslash> <underscore> <A>		: "ɞ̘"	# X-SAMPA [3\_A]  advanced tongue root
 <Multi_key> <dollar> <3> <backslash> <underscore> <a>		: "ɞ̺"	# X-SAMPA [3\_a]  apical
@@ -7340,7 +7340,7 @@ include "%L"
 <Multi_key> <dollar> <4> <underscore> <0>			: "ɾ̥"	# X-SAMPA [4_0]  voiceless
 <Multi_key> <dollar> <4> <underscore> <greater>			: "ɾʼ"	# X-SAMPA [4_>]  ejective
 <Multi_key> <dollar> <4> <underscore> <question> <backslash>	: "ɾˤ"	# X-SAMPA [4_?\]  pharyngealized
-<Multi_key> <dollar> <4> <underscore> <dead_circumflex>		: "ɾ̑"	# X-SAMPA [4_^]  non-syllabic
+<Multi_key> <dollar> <4> <underscore> <dead_circumflex>		: "ɾ̯"	# X-SAMPA [4_^]  non-syllabic
 <Multi_key> <dollar> <4> <underscore> <braceright>		: "ɾ͊"	# X-SAMPA [4_}]  no audible release
 <Multi_key> <dollar> <4> <underscore> <A>			: "ɾ̘"	# X-SAMPA [4_A]  advanced tongue root
 <Multi_key> <dollar> <4> <underscore> <a>			: "ɾ̺"	# X-SAMPA [4_a]  apical
@@ -7391,7 +7391,7 @@ include "%L"
 <Multi_key> <dollar> <5> <underscore> <0>			: "ɫ̥"	# X-SAMPA [5_0]  voiceless
 <Multi_key> <dollar> <5> <underscore> <greater>			: "ɫʼ"	# X-SAMPA [5_>]  ejective
 <Multi_key> <dollar> <5> <underscore> <question> <backslash>	: "ɫˤ"	# X-SAMPA [5_?\]  pharyngealized
-<Multi_key> <dollar> <5> <underscore> <dead_circumflex>		: "ɫ̑"	# X-SAMPA [5_^]  non-syllabic
+<Multi_key> <dollar> <5> <underscore> <dead_circumflex>		: "ɫ̯"	# X-SAMPA [5_^]  non-syllabic
 <Multi_key> <dollar> <5> <underscore> <braceright>		: "ɫ͊"	# X-SAMPA [5_}]  no audible release
 <Multi_key> <dollar> <5> <underscore> <A>			: "ɫ̘"	# X-SAMPA [5_A]  advanced tongue root
 <Multi_key> <dollar> <5> <underscore> <a>			: "ɫ̺"	# X-SAMPA [5_a]  apical
@@ -7442,7 +7442,7 @@ include "%L"
 <Multi_key> <dollar> <6> <underscore> <0>			: "ɐ̥"	# X-SAMPA [6_0]  voiceless
 <Multi_key> <dollar> <6> <underscore> <greater>			: "ɐʼ"	# X-SAMPA [6_>]  ejective
 <Multi_key> <dollar> <6> <underscore> <question> <backslash>	: "ɐˤ"	# X-SAMPA [6_?\]  pharyngealized
-<Multi_key> <dollar> <6> <underscore> <dead_circumflex>		: "ɐ̑"	# X-SAMPA [6_^]  non-syllabic
+<Multi_key> <dollar> <6> <underscore> <dead_circumflex>		: "ɐ̯"	# X-SAMPA [6_^]  non-syllabic
 <Multi_key> <dollar> <6> <underscore> <braceright>		: "ɐ͊"	# X-SAMPA [6_}]  no audible release
 <Multi_key> <dollar> <6> <underscore> <A>			: "ɐ̘"	# X-SAMPA [6_A]  advanced tongue root
 <Multi_key> <dollar> <6> <underscore> <a>			: "ɐ̺"	# X-SAMPA [6_a]  apical
@@ -7493,7 +7493,7 @@ include "%L"
 <Multi_key> <dollar> <7> <underscore> <0>			: "ɤ̥"	# X-SAMPA [7_0]  voiceless
 <Multi_key> <dollar> <7> <underscore> <greater>			: "ɤʼ"	# X-SAMPA [7_>]  ejective
 <Multi_key> <dollar> <7> <underscore> <question> <backslash>	: "ɤˤ"	# X-SAMPA [7_?\]  pharyngealized
-<Multi_key> <dollar> <7> <underscore> <dead_circumflex>		: "ɤ̑"	# X-SAMPA [7_^]  non-syllabic
+<Multi_key> <dollar> <7> <underscore> <dead_circumflex>		: "ɤ̯"	# X-SAMPA [7_^]  non-syllabic
 <Multi_key> <dollar> <7> <underscore> <braceright>		: "ɤ͊"	# X-SAMPA [7_}]  no audible release
 <Multi_key> <dollar> <7> <underscore> <A>			: "ɤ̘"	# X-SAMPA [7_A]  advanced tongue root
 <Multi_key> <dollar> <7> <underscore> <a>			: "ɤ̺"	# X-SAMPA [7_a]  apical
@@ -7544,7 +7544,7 @@ include "%L"
 <Multi_key> <dollar> <8> <underscore> <0>			: "ɵ̥"	# X-SAMPA [8_0]  voiceless
 <Multi_key> <dollar> <8> <underscore> <greater>			: "ɵʼ"	# X-SAMPA [8_>]  ejective
 <Multi_key> <dollar> <8> <underscore> <question> <backslash>	: "ɵˤ"	# X-SAMPA [8_?\]  pharyngealized
-<Multi_key> <dollar> <8> <underscore> <dead_circumflex>		: "ɵ̑"	# X-SAMPA [8_^]  non-syllabic
+<Multi_key> <dollar> <8> <underscore> <dead_circumflex>		: "ɵ̯"	# X-SAMPA [8_^]  non-syllabic
 <Multi_key> <dollar> <8> <underscore> <braceright>		: "ɵ͊"	# X-SAMPA [8_}]  no audible release
 <Multi_key> <dollar> <8> <underscore> <A>			: "ɵ̘"	# X-SAMPA [8_A]  advanced tongue root
 <Multi_key> <dollar> <8> <underscore> <a>			: "ɵ̺"	# X-SAMPA [8_a]  apical
@@ -7595,7 +7595,7 @@ include "%L"
 <Multi_key> <dollar> <9> <underscore> <0>			: "œ̥"	# X-SAMPA [9_0]  voiceless
 <Multi_key> <dollar> <9> <underscore> <greater>			: "œʼ"	# X-SAMPA [9_>]  ejective
 <Multi_key> <dollar> <9> <underscore> <question> <backslash>	: "œˤ"	# X-SAMPA [9_?\]  pharyngealized
-<Multi_key> <dollar> <9> <underscore> <dead_circumflex>		: "œ̑"	# X-SAMPA [9_^]  non-syllabic
+<Multi_key> <dollar> <9> <underscore> <dead_circumflex>		: "œ̯"	# X-SAMPA [9_^]  non-syllabic
 <Multi_key> <dollar> <9> <underscore> <braceright>		: "œ͊"	# X-SAMPA [9_}]  no audible release
 <Multi_key> <dollar> <9> <underscore> <A>			: "œ̘"	# X-SAMPA [9_A]  advanced tongue root
 <Multi_key> <dollar> <9> <underscore> <a>			: "œ̺"	# X-SAMPA [9_a]  apical
@@ -7646,7 +7646,7 @@ include "%L"
 <Multi_key> <dollar> <ampersand> <underscore> <0>		: "ɶ̥"	# X-SAMPA [&_0]  voiceless
 <Multi_key> <dollar> <ampersand> <underscore> <greater>		: "ɶʼ"	# X-SAMPA [&_>]  ejective
 <Multi_key> <dollar> <ampersand> <underscore> <question> <backslash>	: "ɶˤ"	# X-SAMPA [&_?\]  pharyngealized
-<Multi_key> <dollar> <ampersand> <underscore> <dead_circumflex>	: "ɶ̑"	# X-SAMPA [&_^]  non-syllabic
+<Multi_key> <dollar> <ampersand> <underscore> <dead_circumflex>	: "ɶ̯"	# X-SAMPA [&_^]  non-syllabic
 <Multi_key> <dollar> <ampersand> <underscore> <braceright>	: "ɶ͊"	# X-SAMPA [&_}]  no audible release
 <Multi_key> <dollar> <ampersand> <underscore> <A>		: "ɶ̘"	# X-SAMPA [&_A]  advanced tongue root
 <Multi_key> <dollar> <ampersand> <underscore> <a>		: "ɶ̺"	# X-SAMPA [&_a]  apical
@@ -7697,7 +7697,7 @@ include "%L"
 <Multi_key> <dollar> <question> <underscore> <0>			: "ʔ̥"	# X-SAMPA [?_0]  voiceless
 <Multi_key> <dollar> <question> <underscore> <greater>		: "ʔʼ"	# X-SAMPA [?_>]  ejective
 <Multi_key> <dollar> <question> <underscore> <question> <backslash>	: "ʔˤ"	# X-SAMPA [?_?\]  pharyngealized
-<Multi_key> <dollar> <question> <underscore> <dead_circumflex>	: "ʔ̑"	# X-SAMPA [?_^]  non-syllabic
+<Multi_key> <dollar> <question> <underscore> <dead_circumflex>	: "ʔ̯"	# X-SAMPA [?_^]  non-syllabic
 <Multi_key> <dollar> <question> <underscore> <braceright>	: "ʔ͊"	# X-SAMPA [?_}]  no audible release
 <Multi_key> <dollar> <question> <underscore> <A>			: "ʔ̘"	# X-SAMPA [?_A]  advanced tongue root
 <Multi_key> <dollar> <question> <underscore> <a>			: "ʔ̺"	# X-SAMPA [?_a]  apical
@@ -7748,7 +7748,7 @@ include "%L"
 <Multi_key> <dollar> <question> <backslash> <underscore> <0>	: "ʕ̥"	# X-SAMPA [?\_0]  voiceless
 <Multi_key> <dollar> <question> <backslash> <underscore> <greater>	: "ʕʼ"	# X-SAMPA [?\_>]  ejective
 <Multi_key> <dollar> <question> <backslash> <underscore> <question> <backslash>	: "ʕˤ"	# X-SAMPA [?\_?\]  pharyngealized
-<Multi_key> <dollar> <question> <backslash> <underscore> <dead_circumflex>	: "ʕ̑"	# X-SAMPA [?\_^]  non-syllabic
+<Multi_key> <dollar> <question> <backslash> <underscore> <dead_circumflex>	: "ʕ̯"	# X-SAMPA [?\_^]  non-syllabic
 <Multi_key> <dollar> <question> <backslash> <underscore> <braceright>	: "ʕ͊"	# X-SAMPA [?\_}]  no audible release
 <Multi_key> <dollar> <question> <backslash> <underscore> <A>	: "ʕ̘"	# X-SAMPA [?\_A]  advanced tongue root
 <Multi_key> <dollar> <question> <backslash> <underscore> <a>	: "ʕ̺"	# X-SAMPA [?\_a]  apical
@@ -7801,7 +7801,7 @@ include "%L"
 <Multi_key> <dollar> <less> <backslash> <underscore> <0>		: "ʢ̥"	# X-SAMPA [<\_0]  voiceless
 <Multi_key> <dollar> <less> <backslash> <underscore> <greater>	: "ʢʼ"	# X-SAMPA [<\_>]  ejective
 <Multi_key> <dollar> <less> <backslash> <underscore> <question> <backslash>	: "ʢˤ"	# X-SAMPA [<\_?\]  pharyngealized
-<Multi_key> <dollar> <less> <backslash> <underscore> <dead_circumflex>	: "ʢ̑"	# X-SAMPA [<\_^]  non-syllabic
+<Multi_key> <dollar> <less> <backslash> <underscore> <dead_circumflex>	: "ʢ̯"	# X-SAMPA [<\_^]  non-syllabic
 <Multi_key> <dollar> <less> <backslash> <underscore> <braceright>	: "ʢ͊"	# X-SAMPA [<\_}]  no audible release
 <Multi_key> <dollar> <less> <backslash> <underscore> <A>		: "ʢ̘"	# X-SAMPA [<\_A]  advanced tongue root
 <Multi_key> <dollar> <less> <backslash> <underscore> <a>		: "ʢ̺"	# X-SAMPA [<\_a]  apical
@@ -7853,7 +7853,7 @@ include "%L"
 <Multi_key> <dollar> <greater> <backslash> <underscore> <0>	: "ʡ̥"	# X-SAMPA [>\_0]  voiceless
 <Multi_key> <dollar> <greater> <backslash> <underscore> <greater>	: "ʡʼ"	# X-SAMPA [>\_>]  ejective
 <Multi_key> <dollar> <greater> <backslash> <underscore> <question> <backslash>	: "ʡˤ"	# X-SAMPA [>\_?\]  pharyngealized
-<Multi_key> <dollar> <greater> <backslash> <underscore> <dead_circumflex>	: "ʡ̑"	# X-SAMPA [>\_^]  non-syllabic
+<Multi_key> <dollar> <greater> <backslash> <underscore> <dead_circumflex>	: "ʡ̯"	# X-SAMPA [>\_^]  non-syllabic
 <Multi_key> <dollar> <greater> <backslash> <underscore> <braceright>	: "ʡ͊"	# X-SAMPA [>\_}]  no audible release
 <Multi_key> <dollar> <greater> <backslash> <underscore> <A>	: "ʡ̘"	# X-SAMPA [>\_A]  advanced tongue root
 <Multi_key> <dollar> <greater> <backslash> <underscore> <a>	: "ʡ̺"	# X-SAMPA [>\_a]  apical
@@ -7906,7 +7906,7 @@ include "%L"
 <Multi_key> <dollar> <exclam> <backslash> <underscore> <0>	: "ǃ̥"	# X-SAMPA [!\_0]  voiceless
 <Multi_key> <dollar> <exclam> <backslash> <underscore> <greater>	: "ǃʼ"	# X-SAMPA [!\_>]  ejective
 <Multi_key> <dollar> <exclam> <backslash> <underscore> <question> <backslash>	: "ǃˤ"	# X-SAMPA [!\_?\]  pharyngealized
-<Multi_key> <dollar> <exclam> <backslash> <underscore> <dead_circumflex>	: "ǃ̑"	# X-SAMPA [!\_^]  non-syllabic
+<Multi_key> <dollar> <exclam> <backslash> <underscore> <dead_circumflex>	: "ǃ̯"	# X-SAMPA [!\_^]  non-syllabic
 <Multi_key> <dollar> <exclam> <backslash> <underscore> <braceright>	: "ǃ͊"	# X-SAMPA [!\_}]  no audible release
 <Multi_key> <dollar> <exclam> <backslash> <underscore> <A>	: "ǃ̘"	# X-SAMPA [!\_A]  advanced tongue root
 <Multi_key> <dollar> <exclam> <backslash> <underscore> <a>	: "ǃ̺"	# X-SAMPA [!\_a]  apical
@@ -7957,7 +7957,7 @@ include "%L"
 <Multi_key> <dollar> <bar> <backslash> <underscore> <0>		: "ǀ̥"	# X-SAMPA [|\_0]  voiceless
 <Multi_key> <dollar> <bar> <backslash> <underscore> <greater>	: "ǀʼ"	# X-SAMPA [|\_>]  ejective
 <Multi_key> <dollar> <bar> <backslash> <underscore> <question> <backslash>	: "ǀˤ"	# X-SAMPA [|\_?\]  pharyngealized
-<Multi_key> <dollar> <bar> <backslash> <underscore> <dead_circumflex>	: "ǀ̑"	# X-SAMPA [|\_^]  non-syllabic
+<Multi_key> <dollar> <bar> <backslash> <underscore> <dead_circumflex>	: "ǀ̯"	# X-SAMPA [|\_^]  non-syllabic
 <Multi_key> <dollar> <bar> <backslash> <underscore> <braceright>	: "ǀ͊"	# X-SAMPA [|\_}]  no audible release
 <Multi_key> <dollar> <bar> <backslash> <underscore> <A>		: "ǀ̘"	# X-SAMPA [|\_A]  advanced tongue root
 <Multi_key> <dollar> <bar> <backslash> <underscore> <a>		: "ǀ̺"	# X-SAMPA [|\_a]  apical
@@ -8009,7 +8009,7 @@ include "%L"
 <Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <0>	: "ǁ̥"	# X-SAMPA [|\|\_0]  voiceless
 <Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <greater>	: "ǁʼ"	# X-SAMPA [|\|\_>]  ejective
 <Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <question> <backslash>	: "ǁˤ"	# X-SAMPA [|\|\_?\]  pharyngealized
-<Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <dead_circumflex>	: "ǁ̑"	# X-SAMPA [|\|\_^]  non-syllabic
+<Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <dead_circumflex>	: "ǁ̯"	# X-SAMPA [|\|\_^]  non-syllabic
 <Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <braceright>	: "ǁ͊"	# X-SAMPA [|\|\_}]  no audible release
 <Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <A>	: "ǁ̘"	# X-SAMPA [|\|\_A]  advanced tongue root
 <Multi_key> <dollar> <bar> <backslash> <bar> <backslash> <underscore> <a>	: "ǁ̺"	# X-SAMPA [|\|\_a]  apical
@@ -8060,7 +8060,7 @@ include "%L"
 <Multi_key> <dollar> <equal> <backslash> <underscore> <0>	: "ǂ̥"	# X-SAMPA [=\_0]  voiceless
 <Multi_key> <dollar> <equal> <backslash> <underscore> <greater>	: "ǂʼ"	# X-SAMPA [=\_>]  ejective
 <Multi_key> <dollar> <equal> <backslash> <underscore> <question> <backslash>	: "ǂˤ"	# X-SAMPA [=\_?\]  pharyngealized
-<Multi_key> <dollar> <equal> <backslash> <underscore> <dead_circumflex>	: "ǂ̑"	# X-SAMPA [=\_^]  non-syllabic
+<Multi_key> <dollar> <equal> <backslash> <underscore> <dead_circumflex>	: "ǂ̯"	# X-SAMPA [=\_^]  non-syllabic
 <Multi_key> <dollar> <equal> <backslash> <underscore> <braceright>	: "ǂ͊"	# X-SAMPA [=\_}]  no audible release
 <Multi_key> <dollar> <equal> <backslash> <underscore> <A>	: "ǂ̘"	# X-SAMPA [=\_A]  advanced tongue root
 <Multi_key> <dollar> <equal> <backslash> <underscore> <a>	: "ǂ̺"	# X-SAMPA [=\_a]  apical
@@ -8111,7 +8111,7 @@ include "%L"
 <Multi_key> <dollar> <p> <underscore> <d> <underscore> <0>	: "p̪̥"	# X-SAMPA [p_d_0]  voiceless
 <Multi_key> <dollar> <p> <underscore> <d> <underscore> <greater>	: "p̪ʼ"	# X-SAMPA [p_d_>]  ejective
 <Multi_key> <dollar> <p> <underscore> <d> <underscore> <question> <backslash>	: "p̪ˤ"	# X-SAMPA [p_d_?\]  pharyngealized
-<Multi_key> <dollar> <p> <underscore> <d> <underscore> <dead_circumflex>	: "p̪̑"	# X-SAMPA [p_d_^]  non-syllabic
+<Multi_key> <dollar> <p> <underscore> <d> <underscore> <dead_circumflex>	: "p̪̯"	# X-SAMPA [p_d_^]  non-syllabic
 <Multi_key> <dollar> <p> <underscore> <d> <underscore> <braceright>	: "p̪͊"	# X-SAMPA [p_d_}]  no audible release
 <Multi_key> <dollar> <p> <underscore> <d> <underscore> <A>	: "p̪̘"	# X-SAMPA [p_d_A]  advanced tongue root
 <Multi_key> <dollar> <p> <underscore> <d> <underscore> <a>	: "p̪̺"	# X-SAMPA [p_d_a]  apical
@@ -8161,7 +8161,7 @@ include "%L"
 <Multi_key> <dollar> <b> <underscore> <d> <underscore> <0>	: "b̪̥"	# X-SAMPA [b_d_0]  voiceless
 <Multi_key> <dollar> <b> <underscore> <d> <underscore> <greater>	: "b̪ʼ"	# X-SAMPA [b_d_>]  ejective
 <Multi_key> <dollar> <b> <underscore> <d> <underscore> <question> <backslash>	: "b̪ˤ"	# X-SAMPA [b_d_?\]  pharyngealized
-<Multi_key> <dollar> <b> <underscore> <d> <underscore> <dead_circumflex>	: "b̪̑"	# X-SAMPA [b_d_^]  non-syllabic
+<Multi_key> <dollar> <b> <underscore> <d> <underscore> <dead_circumflex>	: "b̪̯"	# X-SAMPA [b_d_^]  non-syllabic
 <Multi_key> <dollar> <b> <underscore> <d> <underscore> <braceright>	: "b̪͊"	# X-SAMPA [b_d_}]  no audible release
 <Multi_key> <dollar> <b> <underscore> <d> <underscore> <A>	: "b̪̘"	# X-SAMPA [b_d_A]  advanced tongue root
 <Multi_key> <dollar> <b> <underscore> <d> <underscore> <a>	: "b̪̺"	# X-SAMPA [b_d_a]  apical
@@ -8212,7 +8212,7 @@ include "%L"
 <Multi_key> <dollar> <3> <dead_grave> <underscore> <0>		: "ɝ̥"	# X-SAMPA [3`_0]  voiceless
 <Multi_key> <dollar> <3> <dead_grave> <underscore> <greater>	: "ɝʼ"	# X-SAMPA [3`_>]  ejective
 <Multi_key> <dollar> <3> <dead_grave> <underscore> <question> <backslash>	: "ɝˤ"	# X-SAMPA [3`_?\]  pharyngealized
-<Multi_key> <dollar> <3> <dead_grave> <underscore> <dead_circumflex>	: "ɝ̑"	# X-SAMPA [3`_^]  non-syllabic
+<Multi_key> <dollar> <3> <dead_grave> <underscore> <dead_circumflex>	: "ɝ̯"	# X-SAMPA [3`_^]  non-syllabic
 <Multi_key> <dollar> <3> <dead_grave> <underscore> <braceright>	: "ɝ͊"	# X-SAMPA [3`_}]  no audible release
 <Multi_key> <dollar> <3> <dead_grave> <underscore> <A>		: "ɝ̘"	# X-SAMPA [3`_A]  advanced tongue root
 <Multi_key> <dollar> <3> <dead_grave> <underscore> <a>		: "ɝ̺"	# X-SAMPA [3`_a]  apical
@@ -8277,7 +8277,7 @@ include "%L"
 <Multi_key> <dollar> <t> <s> <underscore> <0>			: "t͡s̥"	# X-SAMPA [ts_0]  voiceless
 <Multi_key> <dollar> <t> <s> <underscore> <greater>		: "t͡sʼ"	# X-SAMPA [ts_>]  ejective
 <Multi_key> <dollar> <t> <s> <underscore> <question> <backslash>	: "t͡sˤ"	# X-SAMPA [ts_?\]  pharyngealized
-<Multi_key> <dollar> <t> <s> <underscore> <dead_circumflex>	: "t͡s̑"	# X-SAMPA [ts_^]  non-syllabic
+<Multi_key> <dollar> <t> <s> <underscore> <dead_circumflex>	: "t͡s̯"	# X-SAMPA [ts_^]  non-syllabic
 <Multi_key> <dollar> <t> <s> <underscore> <braceright>		: "t͡s͊"	# X-SAMPA [ts_}]  no audible release
 <Multi_key> <dollar> <t> <s> <underscore> <A>			: "t͡s̘"	# X-SAMPA [ts_A]  advanced tongue root
 <Multi_key> <dollar> <t> <s> <underscore> <a>			: "t͡s̺"	# X-SAMPA [ts_a]  apical
@@ -8328,7 +8328,7 @@ include "%L"
 <Multi_key> <dollar> <d> <z> <underscore> <0>			: "d͡z̥"	# X-SAMPA [dz_0]  voiceless
 <Multi_key> <dollar> <d> <z> <underscore> <greater>		: "d͡zʼ"	# X-SAMPA [dz_>]  ejective
 <Multi_key> <dollar> <d> <z> <underscore> <question> <backslash>	: "d͡zˤ"	# X-SAMPA [dz_?\]  pharyngealized
-<Multi_key> <dollar> <d> <z> <underscore> <dead_circumflex>	: "d͡z̑"	# X-SAMPA [dz_^]  non-syllabic
+<Multi_key> <dollar> <d> <z> <underscore> <dead_circumflex>	: "d͡z̯"	# X-SAMPA [dz_^]  non-syllabic
 <Multi_key> <dollar> <d> <z> <underscore> <braceright>		: "d͡z͊"	# X-SAMPA [dz_}]  no audible release
 <Multi_key> <dollar> <d> <z> <underscore> <A>			: "d͡z̘"	# X-SAMPA [dz_A]  advanced tongue root
 <Multi_key> <dollar> <d> <z> <underscore> <a>			: "d͡z̺"	# X-SAMPA [dz_a]  apical
@@ -8379,7 +8379,7 @@ include "%L"
 <Multi_key> <dollar> <t> <S> <underscore> <0>			: "t͡ʃ̥"	# X-SAMPA [tS_0]  voiceless
 <Multi_key> <dollar> <t> <S> <underscore> <greater>		: "t͡ʃʼ"	# X-SAMPA [tS_>]  ejective
 <Multi_key> <dollar> <t> <S> <underscore> <question> <backslash>	: "t͡ʃˤ"	# X-SAMPA [tS_?\]  pharyngealized
-<Multi_key> <dollar> <t> <S> <underscore> <dead_circumflex>	: "t͡ʃ̑"	# X-SAMPA [tS_^]  non-syllabic
+<Multi_key> <dollar> <t> <S> <underscore> <dead_circumflex>	: "t͡ʃ̯"	# X-SAMPA [tS_^]  non-syllabic
 <Multi_key> <dollar> <t> <S> <underscore> <braceright>		: "t͡ʃ͊"	# X-SAMPA [tS_}]  no audible release
 <Multi_key> <dollar> <t> <S> <underscore> <A>			: "t͡ʃ̘"	# X-SAMPA [tS_A]  advanced tongue root
 <Multi_key> <dollar> <t> <S> <underscore> <a>			: "t͡ʃ̺"	# X-SAMPA [tS_a]  apical
@@ -8430,7 +8430,7 @@ include "%L"
 <Multi_key> <dollar> <d> <Z> <underscore> <0>			: "d͡ʒ̥"	# X-SAMPA [dZ_0]  voiceless
 <Multi_key> <dollar> <d> <Z> <underscore> <greater>		: "d͡ʒʼ"	# X-SAMPA [dZ_>]  ejective
 <Multi_key> <dollar> <d> <Z> <underscore> <question> <backslash>	: "d͡ʒˤ"	# X-SAMPA [dZ_?\]  pharyngealized
-<Multi_key> <dollar> <d> <Z> <underscore> <dead_circumflex>	: "d͡ʒ̑"	# X-SAMPA [dZ_^]  non-syllabic
+<Multi_key> <dollar> <d> <Z> <underscore> <dead_circumflex>	: "d͡ʒ̯"	# X-SAMPA [dZ_^]  non-syllabic
 <Multi_key> <dollar> <d> <Z> <underscore> <braceright>		: "d͡ʒ͊"	# X-SAMPA [dZ_}]  no audible release
 <Multi_key> <dollar> <d> <Z> <underscore> <A>			: "d͡ʒ̘"	# X-SAMPA [dZ_A]  advanced tongue root
 <Multi_key> <dollar> <d> <Z> <underscore> <a>			: "d͡ʒ̺"	# X-SAMPA [dZ_a]  apical
@@ -8481,7 +8481,7 @@ include "%L"
 <Multi_key> <dollar> <t> <s> <backslash> <underscore> <0>	: "t͡ɕ̥"	# X-SAMPA [ts\_0]  voiceless
 <Multi_key> <dollar> <t> <s> <backslash> <underscore> <greater>	: "t͡ɕʼ"	# X-SAMPA [ts\_>]  ejective
 <Multi_key> <dollar> <t> <s> <backslash> <underscore> <question> <backslash>	: "t͡ɕˤ"	# X-SAMPA [ts\_?\]  pharyngealized
-<Multi_key> <dollar> <t> <s> <backslash> <underscore> <dead_circumflex>	: "t͡ɕ̑"	# X-SAMPA [ts\_^]  non-syllabic
+<Multi_key> <dollar> <t> <s> <backslash> <underscore> <dead_circumflex>	: "t͡ɕ̯"	# X-SAMPA [ts\_^]  non-syllabic
 <Multi_key> <dollar> <t> <s> <backslash> <underscore> <braceright>	: "t͡ɕ͊"	# X-SAMPA [ts\_}]  no audible release
 <Multi_key> <dollar> <t> <s> <backslash> <underscore> <A>	: "t͡ɕ̘"	# X-SAMPA [ts\_A]  advanced tongue root
 <Multi_key> <dollar> <t> <s> <backslash> <underscore> <a>	: "t͡ɕ̺"	# X-SAMPA [ts\_a]  apical
@@ -8532,7 +8532,7 @@ include "%L"
 <Multi_key> <dollar> <d> <z> <backslash> <underscore> <0>	: "d͡ʑ̥"	# X-SAMPA [dz\_0]  voiceless
 <Multi_key> <dollar> <d> <z> <backslash> <underscore> <greater>	: "d͡ʑʼ"	# X-SAMPA [dz\_>]  ejective
 <Multi_key> <dollar> <d> <z> <backslash> <underscore> <question> <backslash>	: "d͡ʑˤ"	# X-SAMPA [dz\_?\]  pharyngealized
-<Multi_key> <dollar> <d> <z> <backslash> <underscore> <dead_circumflex>	: "d͡ʑ̑"	# X-SAMPA [dz\_^]  non-syllabic
+<Multi_key> <dollar> <d> <z> <backslash> <underscore> <dead_circumflex>	: "d͡ʑ̯"	# X-SAMPA [dz\_^]  non-syllabic
 <Multi_key> <dollar> <d> <z> <backslash> <underscore> <braceright>	: "d͡ʑ͊"	# X-SAMPA [dz\_}]  no audible release
 <Multi_key> <dollar> <d> <z> <backslash> <underscore> <A>	: "d͡ʑ̘"	# X-SAMPA [dz\_A]  advanced tongue root
 <Multi_key> <dollar> <d> <z> <backslash> <underscore> <a>	: "d͡ʑ̺"	# X-SAMPA [dz\_a]  apical
@@ -8583,7 +8583,7 @@ include "%L"
 <Multi_key> <dollar> <t> <K> <underscore> <0>			: "t͡ɬ̥"	# X-SAMPA [tK_0]  voiceless
 <Multi_key> <dollar> <t> <K> <underscore> <greater>		: "t͡ɬʼ"	# X-SAMPA [tK_>]  ejective
 <Multi_key> <dollar> <t> <K> <underscore> <question> <backslash>	: "t͡ɬˤ"	# X-SAMPA [tK_?\]  pharyngealized
-<Multi_key> <dollar> <t> <K> <underscore> <dead_circumflex>	: "t͡ɬ̑"	# X-SAMPA [tK_^]  non-syllabic
+<Multi_key> <dollar> <t> <K> <underscore> <dead_circumflex>	: "t͡ɬ̯"	# X-SAMPA [tK_^]  non-syllabic
 <Multi_key> <dollar> <t> <K> <underscore> <braceright>		: "t͡ɬ͊"	# X-SAMPA [tK_}]  no audible release
 <Multi_key> <dollar> <t> <K> <underscore> <A>			: "t͡ɬ̘"	# X-SAMPA [tK_A]  advanced tongue root
 <Multi_key> <dollar> <t> <K> <underscore> <a>			: "t͡ɬ̺"	# X-SAMPA [tK_a]  apical
@@ -8634,7 +8634,7 @@ include "%L"
 <Multi_key> <dollar> <d> <K> <backslash> <underscore> <0>	: "d͡ɮ̥"	# X-SAMPA [dK\_0]  voiceless
 <Multi_key> <dollar> <d> <K> <backslash> <underscore> <greater>	: "d͡ɮʼ"	# X-SAMPA [dK\_>]  ejective
 <Multi_key> <dollar> <d> <K> <backslash> <underscore> <question> <backslash>	: "d͡ɮˤ"	# X-SAMPA [dK\_?\]  pharyngealized
-<Multi_key> <dollar> <d> <K> <backslash> <underscore> <dead_circumflex>	: "d͡ɮ̑"	# X-SAMPA [dK\_^]  non-syllabic
+<Multi_key> <dollar> <d> <K> <backslash> <underscore> <dead_circumflex>	: "d͡ɮ̯"	# X-SAMPA [dK\_^]  non-syllabic
 <Multi_key> <dollar> <d> <K> <backslash> <underscore> <braceright>	: "d͡ɮ͊"	# X-SAMPA [dK\_}]  no audible release
 <Multi_key> <dollar> <d> <K> <backslash> <underscore> <A>	: "d͡ɮ̘"	# X-SAMPA [dK\_A]  advanced tongue root
 <Multi_key> <dollar> <d> <K> <backslash> <underscore> <a>	: "d͡ɮ̺"	# X-SAMPA [dK\_a]  apical
@@ -8685,7 +8685,7 @@ include "%L"
 <Multi_key> <dollar> <k> <p> <underscore> <0>			: "k͡p̥"	# X-SAMPA [kp_0]  voiceless
 <Multi_key> <dollar> <k> <p> <underscore> <greater>		: "k͡pʼ"	# X-SAMPA [kp_>]  ejective
 <Multi_key> <dollar> <k> <p> <underscore> <question> <backslash>	: "k͡pˤ"	# X-SAMPA [kp_?\]  pharyngealized
-<Multi_key> <dollar> <k> <p> <underscore> <dead_circumflex>	: "k͡p̑"	# X-SAMPA [kp_^]  non-syllabic
+<Multi_key> <dollar> <k> <p> <underscore> <dead_circumflex>	: "k͡p̯"	# X-SAMPA [kp_^]  non-syllabic
 <Multi_key> <dollar> <k> <p> <underscore> <braceright>		: "k͡p͊"	# X-SAMPA [kp_}]  no audible release
 <Multi_key> <dollar> <k> <p> <underscore> <A>			: "k͡p̘"	# X-SAMPA [kp_A]  advanced tongue root
 <Multi_key> <dollar> <k> <p> <underscore> <a>			: "k͡p̺"	# X-SAMPA [kp_a]  apical
@@ -8736,7 +8736,7 @@ include "%L"
 <Multi_key> <dollar> <g> <b> <underscore> <0>			: "ɡ͡b̥"	# X-SAMPA [gb_0]  voiceless
 <Multi_key> <dollar> <g> <b> <underscore> <greater>		: "ɡ͡bʼ"	# X-SAMPA [gb_>]  ejective
 <Multi_key> <dollar> <g> <b> <underscore> <question> <backslash>	: "ɡ͡bˤ"	# X-SAMPA [gb_?\]  pharyngealized
-<Multi_key> <dollar> <g> <b> <underscore> <dead_circumflex>	: "ɡ͡b̑"	# X-SAMPA [gb_^]  non-syllabic
+<Multi_key> <dollar> <g> <b> <underscore> <dead_circumflex>	: "ɡ͡b̯"	# X-SAMPA [gb_^]  non-syllabic
 <Multi_key> <dollar> <g> <b> <underscore> <braceright>		: "ɡ͡b͊"	# X-SAMPA [gb_}]  no audible release
 <Multi_key> <dollar> <g> <b> <underscore> <A>			: "ɡ͡b̘"	# X-SAMPA [gb_A]  advanced tongue root
 <Multi_key> <dollar> <g> <b> <underscore> <a>			: "ɡ͡b̺"	# X-SAMPA [gb_a]  apical
@@ -8787,7 +8787,7 @@ include "%L"
 <Multi_key> <dollar> <N> <m> <underscore> <0>			: "ŋ͡m̥"	# X-SAMPA [Nm_0]  voiceless
 <Multi_key> <dollar> <N> <m> <underscore> <greater>		: "ŋ͡mʼ"	# X-SAMPA [Nm_>]  ejective
 <Multi_key> <dollar> <N> <m> <underscore> <question> <backslash>	: "ŋ͡mˤ"	# X-SAMPA [Nm_?\]  pharyngealized
-<Multi_key> <dollar> <N> <m> <underscore> <dead_circumflex>	: "ŋ͡m̑"	# X-SAMPA [Nm_^]  non-syllabic
+<Multi_key> <dollar> <N> <m> <underscore> <dead_circumflex>	: "ŋ͡m̯"	# X-SAMPA [Nm_^]  non-syllabic
 <Multi_key> <dollar> <N> <m> <underscore> <braceright>		: "ŋ͡m͊"	# X-SAMPA [Nm_}]  no audible release
 <Multi_key> <dollar> <N> <m> <underscore> <A>			: "ŋ͡m̘"	# X-SAMPA [Nm_A]  advanced tongue root
 <Multi_key> <dollar> <N> <m> <underscore> <a>			: "ŋ͡m̺"	# X-SAMPA [Nm_a]  apical
@@ -8838,7 +8838,7 @@ include "%L"
 <Multi_key> <dollar> <v> <underscore> <less> <underscore> <0>	: "ⱱ̥"	# X-SAMPA [v_<_0]  voiceless
 <Multi_key> <dollar> <v> <underscore> <less> <underscore> <greater>	: "ⱱʼ"	# X-SAMPA [v_<_>]  ejective
 <Multi_key> <dollar> <v> <underscore> <less> <underscore> <question> <backslash>	: "ⱱˤ"	# X-SAMPA [v_<_?\]  pharyngealized
-<Multi_key> <dollar> <v> <underscore> <less> <underscore> <dead_circumflex>	: "ⱱ̑"	# X-SAMPA [v_<_^]  non-syllabic
+<Multi_key> <dollar> <v> <underscore> <less> <underscore> <dead_circumflex>	: "ⱱ̯"	# X-SAMPA [v_<_^]  non-syllabic
 <Multi_key> <dollar> <v> <underscore> <less> <underscore> <braceright>	: "ⱱ͊"	# X-SAMPA [v_<_}]  no audible release
 <Multi_key> <dollar> <v> <underscore> <less> <underscore> <A>	: "ⱱ̘"	# X-SAMPA [v_<_A]  advanced tongue root
 <Multi_key> <dollar> <v> <underscore> <less> <underscore> <a>	: "ⱱ̺"	# X-SAMPA [v_<_a]  apical
